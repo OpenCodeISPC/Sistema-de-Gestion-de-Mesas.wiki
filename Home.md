@@ -1,3 +1,5 @@
-Diagrama de flujo inicial
-<img width="1920" height="1080" alt="diagrama de flujo" src="https://github.com/user-attachments/assets/44470e2e-4d54-45c7-9e4c-09e90fdb12d7" />
+
+<img width="1368" height="875" alt="image" src="https://github.com/user-attachments/assets/4d438b3c-2b16-4f63-ba1e-16c9f71aa309" />
+
+
 

@@ -1,6 +1,6 @@
 
 
-[cite_start]Este espacio técnico y metodológico ha sido diseñado por el equipo **OpenCode** para centralizar la documentación, decisiones de arquitectura y flujos de trabajo de nuestro proyecto de fin de año[cite: 544, 735].
+Este espacio técnico y metodológico ha sido diseñado por el equipo **OpenCode** para centralizar la documentación, decisiones de arquitectura y flujos de trabajo de nuestro proyecto de fin de año[cite: 544, 735].
 
 ---
 

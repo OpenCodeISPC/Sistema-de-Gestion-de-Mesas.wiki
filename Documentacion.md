@@ -42,11 +42,11 @@ Como se trata en nuestro caso,de un proyecto de desarrollo de software con fines
 
 Presupuesto Real de Desarrollo (Fase Académica)
 
-*Dado el carácter institucional de la entrega, los costos directos de desarrollo se consideran $0 (cero pesos) o costo hundido. Las herramientas de software utilizadas son de código abierto o poseen licencias gratuitas para estudiantes:
-Horas de Desarrollo: $0 (Trabajo académico de los 5 integrantes).
-Licencias de Software: $0 (Uso de VS Code, Git, GitHub, Docker Community Edition, PostgreSQL y MongoDB).
-Infraestructura de Pruebas (Hosting): $0 (Planes gratuitos de Render o Railway para la presentación de las demos de los Sprints).*
+*Dado el carácter institucional de la entrega, los costos directos de desarrollo se consideran $0 (cero pesos) o costo hundido. Las herramientas de software utilizadas son de código abierto o poseen licencias gratuitas para estudiantes:*
 
+* Horas de Desarrollo:  (Trabajo académico de los 5 integrantes).
+* Licencias de Software:  (Uso de VS Code, Git, GitHub, Docker Community Edition, PostgreSQL y MongoDB).
+* Infraestructura de Pruebas (Hosting):  (Planes gratuitos de Render o Railway para la presentación de las demos de los Sprints).
 * Total Presupuesto Real:  ARS
 * Presupuesto Comercial Estimado (Valor de Mercado)
 

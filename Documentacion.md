@@ -55,6 +55,7 @@ Costos de Infraestructura y Servidores (Mensual)
 Para poner la aplicación en producción listos para el uso diario de un negocio gastronómico con datos reales, se estiman los siguientes servicios mensuales en la nube:*
 
 
-
+|--------------------------------------------|------------------------------------------------------|--------------------------------------------------
+   Concepto /Servicio                           Proveedor sugerido                                    Costo Mensual Estimado
 
 

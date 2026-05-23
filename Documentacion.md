@@ -92,6 +92,9 @@ Viabilidad Económica:
  Plan de Gestión de Riesgos
 |Riesgo Identificado|Tipo|Probabilidad|Impacto|Estragegia de Mitigación|
 |---|---|---|---|---|
+|Pérdida de código o sobreescritura en el repositorio|Tecnico|Baja|Alto|Acordaremos prohibir commits directos a la rama main, se deberá crear Pull Requests (PRs) con revisión de otro integrante.|
+|Falta de participación o deserción de un miembro|Organizacional|Media|Alto|Se realizará un monitoreo semanal del tablero de tareas y del historial de commits de GitHub. Se harán dailys para monitorear el progreso de cada integrante. 
+|
 
 
 

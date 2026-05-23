@@ -55,8 +55,9 @@ Costos de Infraestructura y Servidores (Mensual)
 Para poner la aplicación en producción listos para el uso diario de un negocio gastronómico con datos reales, se estiman los siguientes servicios mensuales en la nube:*
 
 
-| Concepto/Servicio | Proveedor sugerido | Costo Mensual Estimado |
-|Servidor VPS(Backen|Digital | 100
-|d + docker
+| Nombre | Estado | Puerto |
+|---|---|---|
+| API | OK | 8080 |
+| DB | OK | 5432 |
 
 

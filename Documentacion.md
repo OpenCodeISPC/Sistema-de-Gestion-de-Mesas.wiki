@@ -36,13 +36,16 @@ Este es el flujo pensado para el proyecto desde que el mozo visualiza o abre una
 ### Presupuesto del Proyecto
 
 Como se trata en nuestro caso,de un proyecto de desarrollo de software con fines académicos para la cátedra, el presupuesto lo dividimos en dos análisis:
+
 * El costo real actual para el equipo.
 * El costo estimado de mercado de forma profesional.
+
 Presupuesto Real de Desarrollo (Fase Académica)
-Dado el carácter institucional de la entrega, los costos directos de desarrollo se consideran $0 (cero pesos) o costo hundido. Las herramientas de software utilizadas son de código abierto o poseen licencias gratuitas para estudiantes:
+
+**Dado el carácter institucional de la entrega, los costos directos de desarrollo se consideran $0 (cero pesos) o costo hundido. Las herramientas de software utilizadas son de código abierto o poseen licencias gratuitas para estudiantes:
 Horas de Desarrollo: $0 (Trabajo académico de los 5 integrantes).
 Licencias de Software: $0 (Uso de VS Code, Git, GitHub, Docker Community Edition, PostgreSQL y MongoDB).
-Infraestructura de Pruebas (Hosting): $0 (Planes gratuitos de Render o Railway para la presentación de las demos de los Sprints).
+Infraestructura de Pruebas (Hosting): $0 (Planes gratuitos de Render o Railway para la presentación de las demos de los Sprints).**
 Total Presupuesto Real: $0 ARS
 10.2 Presupuesto Comercial Estimado (Valor de Mercado)
 Si este mismo Sistema de Gestión de Mesas para Bares (SGMB) fuera encargado por un cliente real del sector gastronómico, se estimaría el valor comercial de la siguiente manera, considerando los 6 meses de duración:

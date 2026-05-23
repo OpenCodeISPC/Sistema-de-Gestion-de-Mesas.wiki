@@ -63,4 +63,24 @@ Para poner la aplicación en producción listos para el uso diario de un negocio
 | Dominio Web corporativo (.com)| Namecheap / GoDaddy|$1.00 USD (Costo anual de $12)|
 | Total Mensual Operativo/Mantenimiento||$16.00 USD / mes|
 
+Costo de Mano de Obra (Horas/Persona)
+* Esfuerzo total estimado: El equipo dedicará un promedio de 11 horas semanales por persona a lo largo de 24 semanas (6 meses).
+  Total horas del proyecto = 5 integrantes *  11 horas/semana * 24  semanas = 1320 Hs
+* Valor Hora Desarrollador Junior (Referencia): Estimando un valor hora básico de mercado de $3 USD / hora para un perfil trainee/junior en desarrollo.
+* Costo total de mano de obra:
+  1320 hora * $3 USD = $3690 USD
+Resumen General del Presupuesto Comercial
+* Desarrollo e Implementación (Pago único): $3690 USD
+* Mantenimiento e Infraestructura: $16.00 USD / mes
+
+Viabilidad Técnica y Económica.
+Viabilidad Técnica:
+* Stack tecnológico propuesto y justificación: En el backend usaremos Django (Python) y el frontend se construirá sobre Angular. Estas herramientas se justifican por su robustez, seguridad y facilidad para separar el diseño de la lógica del servidor.
+* Infraestructura requerida: Durante el desarrollo se trabajará localmente en las computadoras del equipo usando Docker. Para la demo final, se utilizarán servidores en la nube como Render o Railway en sus capas gratuitas.
+* Conocimientos del equipo: Alta. El equipo cuenta con los conocimientos del trayecto de la carrera necesarios para llevar a cabo el proyecto.
+* Dependencias externas: Librerías de código abierto (Open Source), licencias gratuitas de desarrollo y la API de autenticación externa (OAuth de Google/GitHub) para el ingreso de usuarios.
+
+
+
+
 

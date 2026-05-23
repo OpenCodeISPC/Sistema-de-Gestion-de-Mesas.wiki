@@ -42,15 +42,17 @@ Como se trata en nuestro caso,de un proyecto de desarrollo de software con fines
 
 Presupuesto Real de Desarrollo (Fase Académica)
 
-**Dado el carácter institucional de la entrega, los costos directos de desarrollo se consideran $0 (cero pesos) o costo hundido. Las herramientas de software utilizadas son de código abierto o poseen licencias gratuitas para estudiantes:
+*Dado el carácter institucional de la entrega, los costos directos de desarrollo se consideran $0 (cero pesos) o costo hundido. Las herramientas de software utilizadas son de código abierto o poseen licencias gratuitas para estudiantes:
 Horas de Desarrollo: $0 (Trabajo académico de los 5 integrantes).
 Licencias de Software: $0 (Uso de VS Code, Git, GitHub, Docker Community Edition, PostgreSQL y MongoDB).
-Infraestructura de Pruebas (Hosting): $0 (Planes gratuitos de Render o Railway para la presentación de las demos de los Sprints).**
-Total Presupuesto Real: $0 ARS
-10.2 Presupuesto Comercial Estimado (Valor de Mercado)
-Si este mismo Sistema de Gestión de Mesas para Bares (SGMB) fuera encargado por un cliente real del sector gastronómico, se estimaría el valor comercial de la siguiente manera, considerando los 6 meses de duración:
-A. Costos de Infraestructura y Servidores (Mensual)
-Para poner la aplicación en producción listos para el uso diario de un negocio gastronómico con datos reales, se estiman los siguientes servicios mensuales en la nube:
+Infraestructura de Pruebas (Hosting): $0 (Planes gratuitos de Render o Railway para la presentación de las demos de los Sprints).*
+
+* Total Presupuesto Real:  ARS
+* Presupuesto Comercial Estimado (Valor de Mercado)
+
+*Si este mismo Sistema de Gestión de Mesas para Bares (SGMB) fuera encargado por un cliente real del sector gastronómico, se estimaría el valor comercial de la siguiente manera, considerando los 6 meses de duración:
+Costos de Infraestructura y Servidores (Mensual)
+Para poner la aplicación en producción listos para el uso diario de un negocio gastronómico con datos reales, se estiman los siguientes servicios mensuales en la nube:*
 
 
 

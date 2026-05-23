@@ -112,6 +112,19 @@ Comunicación Externa:
 
 ### Técnicas de Estimación
 
+Para calcular el esfuerzo y la viabilidad de este proyecto,como equipo aplicaremos estas dos técnicas combinadas:
+* Planning Poker (Estimación Ágil en Puntos de Historia): Durante la ceremonia del Sprint Planning, cada integrante del equipo se asignará puntaje basados en la secuencia de Fibonacci (1, 2, 3, 5, 8, 13) a cada Task o User Story en base a su complejidad, ambigüedad y esfuerzo requerido, en lugar de estimar en horas cronológicas rígidas.
+
+### Modelo de Cliclo de Vida
+
+**Agil / Scrum:** Trabajo iterativo en sprints cortos
+
+Aplica cuando:
+* * requisitos cambian
+* * feedback frecuente
+* * entregas rápidas
+Justificación:
+*Se adoptó Scrum porque el cliente necesitaba iteraciones frecuentes y posibilidad de ajustar requerimientos durante todo el desarrollo del producto final.*
 
 
 

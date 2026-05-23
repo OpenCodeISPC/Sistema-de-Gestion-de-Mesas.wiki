@@ -18,18 +18,22 @@ Este es el flujo pensado para el proyecto desde que el mozo visualiza o abre una
 * Apertura de mesa 
 * Cierre de mesa 
 * Visualización del total a pagar 
+
 **Gestión de Pedidos**
 * Agregar pedidos a una mesa 
 * Modificar pedidos 
 * Asociación de productos a pedidos 
 * Cálculo automático del total 
+
 **Flujo de Cocina/Bar** 
 Estados de pedidos: 
 * Pendiente 
 * En preparación 
 * Listo 
-Tiempo Real 
+
+**Tiempo Real** 
 *Actualización automática del estado de mesas y pedidos   ∙ Sincronización entre múltiples usuarios (mozos) 
+
 **Experiencia de Usuario (UX)**
 * Interfaz tipo mapa de mesas 
 * Código de colores para estados 

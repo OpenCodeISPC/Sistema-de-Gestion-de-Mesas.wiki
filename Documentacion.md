@@ -6,8 +6,8 @@ Este es el flujo pensado para el proyecto desde que el mozo visualiza o abre una
 
 ### Diagrama de Gantt - SGMB
 
-<img width="1920" height="1080" alt="diagrama de flujo" src="https://www.canva.com/design/DAHJ2dl5Lzg/ZgR5ncjj_2woMSxd1U9bwA/edit 
-" />
+<img width="1920" height="1080" alt="diagrama de flujo" src="https://www.canva.com/design/DAHJ2dl5Lzg/ZgR5ncjj_2woMSxd1U9bwA/edit" /> 
+
 
 ### Product Backlog
 

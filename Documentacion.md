@@ -110,6 +110,8 @@ Comunicación Externa:
 * Se realizarán consultas técnicas y teóricas durante las clases virtuales.
 * Se usará el Aula Virtual para el envío de las entregas parciales, mostrando el avance al cierre de cada sprint o para despejar dudas sobre el proyecto.
 
+### Técnicas de Estimación
+
 
 
 

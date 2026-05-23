@@ -56,6 +56,6 @@ Para poner la aplicación en producción listos para el uso diario de un negocio
 
 
 | ------------------------------------------ | ------------------------------------------------------ | ------------------------------------------------ |
-|   Concepto /Servicio                       |    Proveedor sugerido                                  | Costo Mensual Estimado                           |
+|   Concepto /Servicio  |    Proveedor sugerido | Costo Mensual Estimado |
 
 

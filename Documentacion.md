@@ -11,10 +11,10 @@ Este es el flujo pensado para el proyecto desde que el mozo visualiza o abre una
 
 [Link: **Product Backlog: Historia de usuario y criterios de aceptación**](https://docs.google.com/spreadsheets/d/1Z3ZZQBKieQn3NOUaCt6vKerRJ7j4_3Tb/edit?usp=sharing&ouid=117130820869309836607&rtpof=true&sd=true)
 
-### Requerimientos:
+### Requerimientos
  Funcionales: 
 
-* RF01 - El sistema debe permitir visualizar las mesas del restaurante.
+*  RF01 - El sistema debe permitir visualizar las mesas del restaurante.
 *  RF02 - El sistema debe mostrar el estado de cada mesa(libre, ocupada, reservada).
 *  RF03 - El sistema debe actualizar el estado de las mesas en estado real.
 *  RF04 - El sistema debe permitir mostrar los pedidos en las áreas de servicio.
@@ -25,11 +25,11 @@ Este es el flujo pensado para el proyecto desde que el mozo visualiza o abre una
 
  No Funcionales:
 
- RNF01 - El sistema debe requerir autenticación mediante usuario y contraseña
- RNF02 - El sistema debe mostrar las mesas en menos de dos segundos
- RNF03 - La interfaz debe ser compatible con dispositivos móviles utilizados por los mozos
- RNF04 - El sistema debe estar disponible las 24hs del día
- RNF05 - La interfaz debe ser intuitiva y no requerir capacitación previa para su uso por parte del personal 
- RNF06 - El sistema debe responder a cualquier acción del usuario en menos de 3 segundos bajo condiciones normales de uso 
+* RNF01 - El sistema debe requerir autenticación mediante usuario y contraseña
+*  RNF02 - El sistema debe mostrar las mesas en menos de dos segundos
+*  RNF03 - La interfaz debe ser compatible con dispositivos móviles utilizados por los mozos
+*  RNF04 - El sistema debe estar disponible las 24hs del día
+*  RNF05 - La interfaz debe ser intuitiva y no requerir capacitación previa para su uso por parte del personal 
+*  RNF06 - El sistema debe responder a cualquier acción del usuario en menos de 3 segundos bajo condiciones normales de uso 
 
 

@@ -1,3 +1,5 @@
+### Interesados externos
+
 Dueños/Administradores de bares medianos y pequeños
 
  * Buscan optimizar costos y ver estadísticas.

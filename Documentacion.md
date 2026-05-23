@@ -129,9 +129,9 @@ Justificación:
 
 ### Tareas Técnicas / Desarrollo
 
-A. Código implementado y funcionando
-B. Revisión de código realizada
-C. Pruebas unitarias aprobadas
+1. Código implementado y funcionando
+2. Revisión de código realizada
+3. Pruebas unitarias aprobadas
 D. Integración correcta en la rama principal sin conflictos y sigue la estructura de carpetas definida.
 E. Validación funcional por QA o usuario responsable
 F. Documentación técnica actualizada

@@ -94,7 +94,9 @@ Viabilidad Económica:
 |---|---|---|---|---|
 |Pérdida de código o sobreescritura en el repositorio|Tecnico|Baja|Alto|Acordaremos prohibir commits directos a la rama main, se deberá crear Pull Requests (PRs) con revisión de otro integrante.|
 |Falta de participación o deserción de un miembro|Organizacional|Media|Alto|Se realizará un monitoreo semanal del tablero de tareas y del historial de commits de GitHub. Se harán dailys para monitorear el progreso de cada integrante. 
-|
+|Conflictos de integración entre Frontend y Backend|Técnico|Baja|Alto|Crearemos un documento compartido en donde anotemos exactamente cómo se van a pasar los datos las pantallas y el servidor, para trabajar en paralelo sin trabarnos/depender del otro compañero.|
+|Acortar el scope del proyecto en base a integrantes|Organizacional|Alta|Alto|Nos apegaremos a las funciones obligatorias del bar y dejar cualquier idea extra o compleja en una lista para el futuro.|
+|Curva de aprendizaje con WebSockets/Channels|Técnico|Alta|Alto|Dedicar un tiempo considerable a  investigar a fondo sobre el tema junto tutoriales de antes de codificar el módulo real para evitar retrasos más adelante. |
 
 
 

@@ -60,5 +60,6 @@ Para poner la aplicación en producción listos para el uso diario de un negocio
 | Servidor VPS (Backend + Docker) | DigitalOcean / AWS | $10.00 USD |
 | Base de Datos Gestionada(PostgreSQL | Supabase / AWS RDS | $5.00 USD |
 | Almacenamiento de logs (MongoDB) | MongoDB Atlas(Capa básica)| $0.00 USD(Capa Base)
+| Dominio Web corporativo (.com)| Namecheap / GoDaddy|$1.00 USD (Costo anual de $12)
 
 

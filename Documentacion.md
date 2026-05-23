@@ -73,7 +73,7 @@ Resumen General del Presupuesto Comercial
 * Desarrollo e Implementación (Pago único): $3690 USD
 * Mantenimiento e Infraestructura: $16.00 USD / mes
 
-Viabilidad Técnica y Económica.
+###Viabilidad Técnica y Económica.
 Viabilidad Técnica:
 * Stack tecnológico propuesto y justificación: En el backend usaremos Django (Python) y el frontend se construirá sobre Angular. Estas herramientas se justifican por su robustez, seguridad y facilidad para separar el diseño de la lógica del servidor.
 * Infraestructura requerida: Durante el desarrollo se trabajará localmente en las computadoras del equipo usando Docker. Para la demo final, se utilizarán servidores en la nube como Render o Railway en sus capas gratuitas.
@@ -89,7 +89,7 @@ Viabilidad Económica:
 * ROI o Beneficio esperado: Es un beneficio de tipo cualitativo y académico. El retorno es la adquisición de experiencia real en metodologías ágiles, trabajo en equipo y el despliegue de una aplicación Full Stack real para aprobar el módulo.
 * Tipo de presupuesto: El presupuesto es estimado con fines académicos.
 
- Plan de Gestión de Riesgos
+ ###Plan de Gestión de Riesgos
 |Riesgo Identificado|Tipo|Probabilidad|Impacto|Estragegia de Mitigación|
 |---|---|---|---|---|
 |Pérdida de código o sobreescritura en el repositorio|Tecnico|Baja|Alto|Acordaremos prohibir commits directos a la rama main, se deberá crear Pull Requests (PRs) con revisión de otro integrante.|
@@ -97,6 +97,20 @@ Viabilidad Económica:
 |Conflictos de integración entre Frontend y Backend|Técnico|Baja|Alto|Crearemos un documento compartido en donde anotemos exactamente cómo se van a pasar los datos las pantallas y el servidor, para trabajar en paralelo sin trabarnos/depender del otro compañero.|
 |Acortar el scope del proyecto en base a integrantes|Organizacional|Alta|Alto|Nos apegaremos a las funciones obligatorias del bar y dejar cualquier idea extra o compleja en una lista para el futuro.|
 |Curva de aprendizaje con WebSockets/Channels|Técnico|Alta|Alto|Dedicar un tiempo considerable a  investigar a fondo sobre el tema junto tutoriales de antes de codificar el módulo real para evitar retrasos más adelante. |
+
+###Plan de gestión de las comunicaciones
+
+*En nuestro equipo se establecen los siguientes canales de comunicación y ceremonias:*
+
+Sincronización Interna (Equipo):
+* Reuniones de Planificación/Retrospectiva: Cada 3 semanas de manera virtual (vía Google Meet o Discord) coincidiendo con el inicio y fin de cada Sprint.
+* Sincronizaciones cortas (Dailys): 2 veces por semana vía chat grupal de WhatsApp/Discord para comentar el progreso de cada uno.
+* Gestión de tareas: Tablero digital en GitHub Projects para visualizar el estado de los requerimientos (To Do, In Progress, Testing, Done) de los miembros.
+Comunicación Externa:
+* Se realizarán consultas técnicas y teóricas durante las clases virtuales.
+* Se usará el Aula Virtual para el envío de las entregas parciales, mostrando el avance al cierre de cada sprint o para despejar dudas sobre el proyecto.
+
+
 
 
 

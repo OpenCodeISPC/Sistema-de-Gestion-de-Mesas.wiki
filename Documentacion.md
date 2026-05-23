@@ -32,7 +32,8 @@ Estados de pedidos:
 * Listo 
 
 **Tiempo Real** 
-*Actualización automática del estado de mesas y pedidos   ∙ Sincronización entre múltiples usuarios (mozos) 
+*Actualización automática del estado de mesas y pedidos
+*Sincronización entre múltiples usuarios (mozos) 
 
 **Experiencia de Usuario (UX)**
 * Interfaz tipo mapa de mesas 

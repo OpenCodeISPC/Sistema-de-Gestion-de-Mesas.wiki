@@ -140,13 +140,13 @@ Justificación:
 9. La vista o componente es responsive y funciona correctamente en distintos tamaños de pantalla.
 10. Sin efectos críticos abiertos
 11. El código está documentado internamente cuando es necesario:
-** Nombres claros, comentarios útiles.
-** Angular: Se usan comentarios JS Doc o similares para documentar componentes, servicios y métodos clave.
-** Django: Los modelos y vistas críticos tienen docstrings claros explicando su propósito y lógica.
+* Nombres claros, comentarios útiles.
+* Angular: Se usan comentarios JS Doc o similares para documentar componentes, servicios y métodos clave.
+* Django: Los modelos y vistas críticos tienen docstrings claros explicando su propósito y lógica.
 12. El código es limpio, legible y sigue las convenciones acordadas: 
-** HTML semántico, buenas prácticas en CSS.
-** Angular: Se respeta la guía de estilo de Angular (estructura por módulos o feature). Los componentes son modulares y siguen el principio de responsabilidad única(SRP).
-** Django: Se siguen las convenciones de Django(estructura de apps, modelos, vistas, templates). Se utiliza el patrón MVT (Model-View-Template).
+* HTML semántico, buenas prácticas en CSS.
+* Angular: Se respeta la guía de estilo de Angular (estructura por módulos o feature). Los componentes son modulares y siguen el principio de responsabilidad única(SRP).
+* Django: Se siguen las convenciones de Django(estructura de apps, modelos, vistas, templates). Se utiliza el patrón MVT (Model-View-Template).
 
 ### Tareas de Documentación (Wiki, DoD, ceremonias, manuales, readme)
 

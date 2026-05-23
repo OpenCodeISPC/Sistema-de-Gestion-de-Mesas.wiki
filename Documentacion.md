@@ -25,11 +25,31 @@ Este es el flujo pensado para el proyecto desde que el mozo visualiza o abre una
 
  No Funcionales:
 
-* RNF01 - El sistema debe requerir autenticación mediante usuario y contraseña
+*  RNF01 - El sistema debe requerir autenticación mediante usuario y contraseña
 *  RNF02 - El sistema debe mostrar las mesas en menos de dos segundos
 *  RNF03 - La interfaz debe ser compatible con dispositivos móviles utilizados por los mozos
 *  RNF04 - El sistema debe estar disponible las 24hs del día
 *  RNF05 - La interfaz debe ser intuitiva y no requerir capacitación previa para su uso por parte del personal 
 *  RNF06 - El sistema debe responder a cualquier acción del usuario en menos de 3 segundos bajo condiciones normales de uso 
+
+
+### Presupuesto del Proyecto
+
+Como se trata en nuestro caso,de un proyecto de desarrollo de software con fines académicos para la cátedra, el presupuesto lo dividimos en dos análisis:
+* El costo real actual para el equipo.
+* El costo estimado de mercado de forma profesional.
+Presupuesto Real de Desarrollo (Fase Académica)
+Dado el carácter institucional de la entrega, los costos directos de desarrollo se consideran $0 (cero pesos) o costo hundido. Las herramientas de software utilizadas son de código abierto o poseen licencias gratuitas para estudiantes:
+Horas de Desarrollo: $0 (Trabajo académico de los 5 integrantes).
+Licencias de Software: $0 (Uso de VS Code, Git, GitHub, Docker Community Edition, PostgreSQL y MongoDB).
+Infraestructura de Pruebas (Hosting): $0 (Planes gratuitos de Render o Railway para la presentación de las demos de los Sprints).
+Total Presupuesto Real: $0 ARS
+10.2 Presupuesto Comercial Estimado (Valor de Mercado)
+Si este mismo Sistema de Gestión de Mesas para Bares (SGMB) fuera encargado por un cliente real del sector gastronómico, se estimaría el valor comercial de la siguiente manera, considerando los 6 meses de duración:
+A. Costos de Infraestructura y Servidores (Mensual)
+Para poner la aplicación en producción listos para el uso diario de un negocio gastronómico con datos reales, se estiman los siguientes servicios mensuales en la nube:
+
+
+
 
 

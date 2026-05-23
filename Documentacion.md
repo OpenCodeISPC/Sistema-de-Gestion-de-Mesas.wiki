@@ -80,6 +80,19 @@ Viabilidad Técnica:
 * Conocimientos del equipo: Alta. El equipo cuenta con los conocimientos del trayecto de la carrera necesarios para llevar a cabo el proyecto.
 * Dependencias externas: Librerías de código abierto (Open Source), licencias gratuitas de desarrollo y la API de autenticación externa (OAuth de Google/GitHub) para el ingreso de usuarios.
 
+Viabilidad Económica:
+* Estimación de esfuerzo: Se calcula una dedicación estimada de 10 a 12 horas semanales por persona durante los 6 meses de cursado del proyecto.
+* Costos principales: El costo de desarrollo directo en esta etapa académica se considera "Costo Hundido", el cual serían las horas de trabajo de cada estudiante que conforma nuestro grupo. Los recursos de infraestructura utilizados en este caso son de capa gratuita o código abierto (Open Source). Entre ellas se encuentran:
+  Entorno de desarrollo: VS Code, Git, GitHub (Gratuito).
+  Bases de datos: PostgreSQL y MongoDB Community Edition (Gratuito).
+  Hosting: Render / Railway (Capa gratuita para la demo).
+* ROI o Beneficio esperado: Es un beneficio de tipo cualitativo y académico. El retorno es la adquisición de experiencia real en metodologías ágiles, trabajo en equipo y el despliegue de una aplicación Full Stack real para aprobar el módulo.
+* Tipo de presupuesto: El presupuesto es estimado con fines académicos.
+
+ Plan de Gestión de Riesgos
+|Riesgo Identificado|Tipo|Probabilidad|Impacto|Estragegia de Mitigación|
+|---|---|---|---|---|
+
 
 
 

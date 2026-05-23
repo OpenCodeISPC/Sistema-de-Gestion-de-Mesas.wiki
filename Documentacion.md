@@ -57,7 +57,8 @@ Para poner la aplicación en producción listos para el uso diario de un negocio
 
 | Concepto/Servicio | Proveedor Sugerido | Costo Mensual Estimado |
 |---|---|---|
-| Servidor Vps(Backend + Docker | DigitalOcean | $10.00 usd |
+| Servidor VPS (Backend + Docker) | DigitalOcean / AWS | $10.00 USD |
 | Base de Datos Gestionada(PostgreSQL | Supabase / AWS RDS | $5.00 USD |
+| Almacenamiento de logs (MongoDB) | MongoDB Atlas(Capa básica)| $0.00 USD(Capa Base)
 
 

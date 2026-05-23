@@ -12,7 +12,7 @@ Este es el flujo pensado para el proyecto desde que el mozo visualiza o abre una
 [Link: **Product Backlog: Historia de usuario y criterios de aceptación**](https://docs.google.com/spreadsheets/d/1Z3ZZQBKieQn3NOUaCt6vKerRJ7j4_3Tb/edit?usp=sharing&ouid=117130820869309836607&rtpof=true&sd=true)
 
 ### Requerimientos:
- ## Funcionales: 
+ Funcionales: 
 
 * RF01 - El sistema debe permitir visualizar las mesas del restaurante.
 *  RF02 - El sistema debe mostrar el estado de cada mesa(libre, ocupada, reservada).
@@ -23,7 +23,7 @@ Este es el flujo pensado para el proyecto desde que el mozo visualiza o abre una
 *  RF07 -El sistema debe poder registrar y almacenar los cobros de las mesas.
 *  RF08- El sistema debe actualizar el estado de las mesas en estado real.
 
- ## No Funcionales
+ No Funcionales:
 
  RNF01 - El sistema debe requerir autenticación mediante usuario y contraseña
  RNF02 - El sistema debe mostrar las mesas en menos de dos segundos

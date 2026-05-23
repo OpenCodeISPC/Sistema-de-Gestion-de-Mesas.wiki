@@ -120,11 +120,44 @@ Para calcular el esfuerzo y la viabilidad de este proyecto,como equipo aplicarem
 **Agil / Scrum:** Trabajo iterativo en sprints cortos
 
 Aplica cuando:
-* * requisitos cambian
-* * feedback frecuente
-* * entregas rápidas
+* requisitos cambian
+* feedback frecuente
+* entregas rápidas
+
 Justificación:
 *Se adoptó Scrum porque el cliente necesitaba iteraciones frecuentes y posibilidad de ajustar requerimientos durante todo el desarrollo del producto final.*
+
+### Tareas Técnicas / Desarrollo
+
+A. Código implementado y funcionando
+B. Revisión de código realizada
+C. Pruebas unitarias aprobadas
+D. Integración correcta en la rama principal sin conflictos y sigue la estructura de carpetas definida.
+E. Validación funcional por QA o usuario responsable
+F. Documentación técnica actualizada
+G. El código está correctamente versionado en Git y tiene mensajes de commit claros, atómicos y con prefijos.
+H. Se ejecutó Lighthouse y no se obtuvieron valores críticos (<60%) sin justificar.
+I. La vista o componente es responsive y funciona correctamente en distintos tamaños de pantalla.
+J. Sin efectos críticos abiertos
+K. El código está documentado internamente cuando es necesario:
+** Nombres claros, comentarios útiles.
+** Angular: Se usan comentarios JS Doc o similares para documentar componentes, servicios y métodos clave.
+** Django: Los modelos y vistas críticos tienen docstrings claros explicando su propósito y lógica.
+L. El código es limpio, legible y sigue las convenciones acordadas: 
+** HTML semántico, buenas prácticas en CSS.
+** Angular: Se respeta la guía de estilo de Angular (estructura por módulos o feature). Los componentes son modulares y siguen el principio de responsabilidad única(SRP).
+** Django: Se siguen las convenciones de Django(estructura de apps, modelos, vistas, templates). Se utiliza el patrón MVT (Model-View-Template).
+
+### Tareas de Documentación (Wiki, DoD, ceremonias, manuales, readme)
+
+* El contenido está completo, claro y redactado correctamente.
+* Se usó vocabulario técnico apropiado y sin errores gramaticales ni ortográficos.
+* Está alojado en la ubicación correspondiente (Wiki, README).
+* Refleja el estado actual del proyecto a la fecha de entrega.
+* Fue revisado por otro miembro del equipo.
+
+
+
 
 
 

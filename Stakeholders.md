@@ -1,4 +1,4 @@
-### Interesados externos
+# Interesados externos
 
 Dueños/Administradores de bares medianos y pequeños
 

@@ -9,7 +9,7 @@ En el equipo OpenCode, las responsabilidades han sido distribuidas bajo el marco
 ### Dirección y Coordinación
 * **Product Manager:** Minoldo Aldo Alejandro
   * *Responsabilidades:* Nexo de comunicación con la cátedra institucional y encargado de priorizar los requerimientos del producto.
-* ** Scrum Master:** Moreno Juan Ignacio
+* **Scrum Master:** Moreno Juan Ignacio
   * *Responsabilidades:* Punto de contacto principal, facilitador de ceremonias ágiles (Sprints, Dailys) y coordinación de entregas parciales.
 
 ### Desarrollo Backend

@@ -11,36 +11,6 @@ Este es el flujo pensado para el proyecto desde que el mozo visualiza o abre una
 
 [Link: **Product Backlog: Historia de usuario y criterios de aceptación**](https://docs.google.com/spreadsheets/d/1Z3ZZQBKieQn3NOUaCt6vKerRJ7j4_3Tb/edit?usp=sharing&ouid=117130820869309836607&rtpof=true&sd=true)
 
-### Funcionalidades Principales(MVP)
-
-**Gestión de Mesas**
-* Visualización de mesas (libre, ocupada, reservada) 
-* Apertura de mesa 
-* Cierre de mesa 
-* Visualización del total a pagar 
-
-**Gestión de Pedidos**
-* Agregar pedidos a una mesa 
-* Modificar pedidos 
-* Asociación de productos a pedidos 
-* Cálculo automático del total 
-
-**Flujo de Cocina/Bar** 
-Estados de pedidos: 
-* Pendiente 
-* En preparación 
-* Listo 
-
-**Tiempo Real** 
-* Actualización automática del estado de mesas y pedidos
-* Sincronización entre múltiples usuarios (mozos) 
-
-**Experiencia de Usuario (UX)**
-* Interfaz tipo mapa de mesas 
-* Código de colores para estados 
-* Optimización para tablets y celulares 
-* Fluidez y rapidez en la interacción 
-
 ### Requerimientos
  Funcionales: 
 

@@ -1,6 +1,6 @@
 #  Definition of Done (DoD) - Open Code
 
-**Objetivo:** Asegurar que cada tarea esté completamente terminada y cumpla con los estándares mínimos de calidad acordados por el equipo de Thinktopia.
+**Objetivo:** Asegurar que cada tarea esté completamente terminada y cumpla con los estándares mínimos de calidad acordados por el equipo.
 
 ## Alcance
 

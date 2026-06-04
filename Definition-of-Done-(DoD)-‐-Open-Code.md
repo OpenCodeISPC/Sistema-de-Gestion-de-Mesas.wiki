@@ -18,6 +18,7 @@
 
 * Documentación asociada a entregas
 
+Para considerar un tarea finalizada, deberá cumplir los siguientes criterios en: 
 ### Tareas Técnicas / Desarrollo
 
 1. Código implementado y funcionando

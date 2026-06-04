@@ -11,6 +11,8 @@ Este es el flujo pensado para el proyecto desde que el mozo visualiza o abre una
 
 [Link: **Product Backlog: Historia de usuario y criterios de aceptación**](https://docs.google.com/spreadsheets/d/1Z3ZZQBKieQn3NOUaCt6vKerRJ7j4_3Tb/edit?usp=sharing&ouid=117130820869309836607&rtpof=true&sd=true)
 
+### 4- Diagrama de caso de Uso
+[Link de Caso de Uso](https://lucid.app/lucidchart/de9051ba-7e1c-4b86-b6c1-d6563181af45/edit?beaconFlowId=6D932E0EF6FA23D3&page=.Q4MUjXso07N&invitationId=inv_37db8d10-3f11-458a-9e5e-a21111f181e6#)
 ### Requerimientos
  Funcionales: 
 

@@ -26,4 +26,32 @@ Buscamos alcanzar un ecosistema de trabajo eficiente donde:
 A través de **SGMB**, queremos demostrar cómo la tecnología adecuada y una arquitectura robusta pueden simplificar las tareas cotidianas, devolviendo el foco del negocio a lo que verdaderamente importa: la fluidez en el servicio y una experiencia excelente para el comensal.
 
 
+### Funcionalidades Principales Del Proyecto(MVP)
 
+**Gestión de Mesas**
+* Visualización de mesas (libre, ocupada, reservada) 
+* Apertura de mesa 
+* Cierre de mesa 
+* Visualización del total a pagar 
+
+**Gestión de Pedidos**
+* Agregar pedidos a una mesa 
+* Modificar pedidos 
+* Asociación de productos a pedidos 
+* Cálculo automático del total 
+
+**Flujo de Cocina/Bar** 
+Estados de pedidos: 
+* Pendiente 
+* En preparación 
+* Listo 
+
+**Tiempo Real** 
+* Actualización automática del estado de mesas y pedidos
+* Sincronización entre múltiples usuarios (mozos) 
+
+**Experiencia de Usuario (UX)**
+* Interfaz tipo mapa de mesas 
+* Código de colores para estados 
+* Optimización para tablets y celulares 
+* Fluidez y rapidez en la interacción 

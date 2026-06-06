@@ -11,7 +11,7 @@ Este es el flujo pensado para el proyecto desde que el mozo visualiza o abre una
 
 [Link: **Product Backlog: Historia de usuario y criterios de aceptación**](https://docs.google.com/spreadsheets/d/1Z3ZZQBKieQn3NOUaCt6vKerRJ7j4_3Tb/edit?usp=sharing&ouid=117130820869309836607&rtpof=true&sd=true)
 
-### 4 Diagrama del Modelo Relacional de la BD
+### 4- Diagrama Modelo Relacional BD
 <img width="1240" height="1754" alt="modelo-logico-relacional_page-0001" src="https://github.com/user-attachments/assets/534e03bb-5c0b-4dfa-9571-92c3d3138878" />
 <img width="1240" height="1754" alt="modelo-logico-relacional_page-0002" src="https://github.com/user-attachments/assets/2cf45737-19bb-41ec-89ed-86d30cbe296b" />
 

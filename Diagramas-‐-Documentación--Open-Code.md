@@ -16,7 +16,7 @@ Este es el flujo pensado para el proyecto desde que el mozo visualiza o abre una
 <img width="1240" height="1754" alt="modelo-logico-relacional_page-0002" src="https://github.com/user-attachments/assets/2cf45737-19bb-41ec-89ed-86d30cbe296b" />
 
 ### 5- Diagrama caso de Uso
-<img width="2456" height="2018" alt="Diagrama de caso de uso_page-0001 1" src="https://github.com/user-attachments/assets/33bb8860-0f17-4cd4-a02a-0d93538ebf29" />
+<img width="2807" height="990" alt="Diagrama de caso de uso- Open Code" src="https://github.com/user-attachments/assets/95c3ebac-c16b-4bc3-87b0-85f54ed20a83" />
 
 ### 6- Paleta de colores
 <img width="900" height="1600" alt="paletta_de_colores" src="https://github.com/user-attachments/assets/002acbdb-868a-4d7a-9884-64a7856cd3b4" />

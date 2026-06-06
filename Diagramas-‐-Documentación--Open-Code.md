@@ -15,7 +15,7 @@ Este es el flujo pensado para el proyecto desde que el mozo visualiza o abre una
 <img width="1240" height="1754" alt="modelo-logico-relacional_page-0001" src="https://github.com/user-attachments/assets/534e03bb-5c0b-4dfa-9571-92c3d3138878" />
 <img width="1240" height="1754" alt="modelo-logico-relacional_page-0002" src="https://github.com/user-attachments/assets/2cf45737-19bb-41ec-89ed-86d30cbe296b" />
 
-### 5- Diagrama de caso de Uso
+### 5- Diagrama caso de Uso
 <img width="2456" height="2018" alt="Diagrama de caso de uso_page-0001 1" src="https://github.com/user-attachments/assets/33bb8860-0f17-4cd4-a02a-0d93538ebf29" />
 
 ### 6- Requerimientos

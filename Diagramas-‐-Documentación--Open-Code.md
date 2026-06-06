@@ -18,7 +18,10 @@ Este es el flujo pensado para el proyecto desde que el mozo visualiza o abre una
 ### 5- Diagrama caso de Uso
 <img width="2456" height="2018" alt="Diagrama de caso de uso_page-0001 1" src="https://github.com/user-attachments/assets/33bb8860-0f17-4cd4-a02a-0d93538ebf29" />
 
-### 6- Requerimientos
+### 6- Paleta de colores
+<img width="900" height="1600" alt="paletta_de_colores" src="https://github.com/user-attachments/assets/002acbdb-868a-4d7a-9884-64a7856cd3b4" />
+
+### 7- Requerimientos
  Funcionales: 
 
 *  RF01 - El sistema debe permitir visualizar las mesas del restaurante.

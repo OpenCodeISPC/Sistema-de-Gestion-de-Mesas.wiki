@@ -51,7 +51,8 @@ Pantalla de login con selección de rol y accesos a registro y recuperación de 
 **Detalle de Mesa**
 Pantalla de gestión de pedidos por mesa: catálogo de productos, pedido actual, estado del pedido y acciones de confirmación/cierre.
 <img width="1169" height="580" alt="image" src="https://github.com/user-attachments/assets/22fb0159-be61-41dc-be6e-2302c463bc4f" />
-<img width="966" height="630" alt="image" src="https://github.com/user-attachments/assets/426564ed-023b-4e45-8e15-b9921396cf0f" />
+<img width="965" height="600" alt="image" src="https://github.com/user-attachments/assets/6b9eaa38-fbe6-4388-a8ee-61b1bc29a6f6" />
+
 
 ### 10- Requerimientos
  Funcionales: 

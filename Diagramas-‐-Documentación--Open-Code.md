@@ -34,7 +34,26 @@ Esta estructura aprovecha las ventajas de MongoDB al reducir la necesidad de rea
 ### 8- Paleta de colores
 <img width="900" height="1600" alt="paletta_de_colores" src="https://github.com/user-attachments/assets/002acbdb-868a-4d7a-9884-64a7856cd3b4" />
 
-### 9- Requerimientos
+### 9- Estructura del Frontend
+
+Wireframes de las principales pantallas del sistema, contemplando los breakpoints de Mobile, Tablet y Desktop.
+
+**Registro de Usuario**
+Pantalla de creación de cuenta con selección de rol de acceso (Cocina, Barra, Mozo, Administrador).
+<img width="1085" height="741" alt="image" src="https://github.com/user-attachments/assets/dda499d8-fec9-4e96-9ef9-35572dbff962" />
+<img width="889" height="581" alt="image" src="https://github.com/user-attachments/assets/6c892f5b-9ca1-461c-9ef4-92731b882f00" />
+
+**Inicio de Sesión**
+Pantalla de login con selección de rol y accesos a registro y recuperación de contraseña.
+<img width="1084" height="737" alt="image" src="https://github.com/user-attachments/assets/8bd38e25-30ae-4514-bad1-5c2d4b9c6194" />
+<img width="894" height="584" alt="image" src="https://github.com/user-attachments/assets/f680bae8-a249-454d-a11f-3ff70f2ec46e" />
+
+**Detalle de Mesa**
+Pantalla de gestión de pedidos por mesa: catálogo de productos, pedido actual, estado del pedido y acciones de confirmación/cierre.
+<img width="1169" height="800" alt="image" src="https://github.com/user-attachments/assets/22fb0159-be61-41dc-be6e-2302c463bc4f" />
+<img width="966" height="630" alt="image" src="https://github.com/user-attachments/assets/426564ed-023b-4e45-8e15-b9921396cf0f" />
+
+### 10- Requerimientos
  Funcionales: 
 
 *  RF01 - El sistema debe permitir visualizar las mesas del restaurante.

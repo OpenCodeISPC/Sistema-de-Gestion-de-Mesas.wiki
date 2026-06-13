@@ -40,7 +40,7 @@ Wireframes de las principales pantallas del sistema, contemplando los breakpoint
 
 **Registro de Usuario**
 Pantalla de creación de cuenta con selección de rol de acceso (Cocina, Barra, Mozo, Administrador).
-<img width="1085" height="741" alt="image" src="https://github.com/user-attachments/assets/dda499d8-fec9-4e96-9ef9-35572dbff962" />
+<img width="1085" height="600" alt="image" src="https://github.com/user-attachments/assets/dda499d8-fec9-4e96-9ef9-35572dbff962" />
 <img width="889" height="581" alt="image" src="https://github.com/user-attachments/assets/6c892f5b-9ca1-461c-9ef4-92731b882f00" />
 
 **Inicio de Sesión**

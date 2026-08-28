@@ -1,6 +1,6 @@
-###  Plan de Gestion de Configuración y estructura de trabajo documentada: [Plan de Gestion]
+#  Gestion de Configuración y Desarrollo Colaborativo:
 
-# Changelog
+4. # Changelog
 
 Todos los cambios notables en este proyecto serán documentados en este archivo.
 

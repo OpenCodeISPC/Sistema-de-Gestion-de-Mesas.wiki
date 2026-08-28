@@ -254,9 +254,6 @@ Bootstrap Icons (`bi bi-*`) en todos los módulos: `bi-grid-3x3-gap` (mesas), `b
 
 <img width="1159" height="543" alt="image" src="https://github.com/user-attachments/assets/82aca459-2b00-4356-9184-0d3149baed49" />
 
-### Coherencia diseño / implementación y próximos pasos
-
-Las pantallas y el design kit documentados corresponden a la implementación real del frontend en la rama main.
 
 ## 11- Requerimientos
  Funcionales: 

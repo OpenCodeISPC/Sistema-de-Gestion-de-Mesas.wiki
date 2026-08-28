@@ -19,6 +19,46 @@ main
     ├── rama-mili
     └── rama-nicolas
 ```
+## 3. Estructura del Trabajo Documentada    
+
+**Estrategia de ramas utilizada**
+
+Para el desarrollo del Sistema de Gestión de Mesas para Bares (SGMB), adoptamos una estrategia híbrida basada en Git Flow combinada con Feature Branching (por desarrollador). Esta estructura se compone de la siguiente manera:
+
+* main: Es la rama principal y refleja el estado de producción del sistema. Solo contiene código estable y funcional.
+
+* development: Funciona como la rama de integración principal. Aquí se unifican los cambios y nuevas funcionalidades antes de pasar a producción.
+
+* Ramas individuales (Feature branches): Se crearon ramas específicas para cada integrante del equipo (rama-aldo, rama-juan, rama-mariano, rama-mili, rama-nicolas). En estas ramas se trabaja de forma aislada el contenido de las issues asignadas en el Sprint Backlog.
+
+**Justificación:** Esta estrategia es altamente adecuada para nuestro equipo de cinco integrantes porque permite que cada desarrollador trabaje en sus tareas asignadas sin generar conflictos directos con el código de sus compañeros. Al centralizar la integración en development, el equipo puede probar la compatibilidad de los cambios antes de exponerlos en la rama main, asegurando la estabilidad del proyecto.
+
+**Convenciones acordadas por el equipo**
+
+Para mantener el orden y la legibilidad en el repositorio, se establecieron las siguientes pautas:
+
+**Nomenclatura de ramas:** Se utiliza un formato estandarizado y simple basado en el nombre del desarrollador (ej. rama-mili, rama-aldo). Esto facilita la rápida identificación del responsable de cada flujo de trabajo.
+
+**Formato de mensajes de commit:** Se adoptó una convención basada en prefijos descriptivos que indican la naturaleza del cambio, seguidos de una breve explicación. Algunos ejemplos utilizados en el proyecto son:
+
+* feat: para nuevas funcionalidades (ej. feat: primer commit del proyecto...).
+
+* add: para la incorporación de nuevos elementos o modelos (ej. add: agregamos el model de DetallePedido).
+
+* docs: para actualizaciones en la documentación (ej. docs: agrego el CHANGELOG.md...).
+
+**Proceso de revisión e integración:** El flujo de trabajo exige que los desarrolladores suban sus cambios a sus ramas individuales. Luego, se realiza un merge hacia la rama development para integrar el trabajo del sprint. Finalmente, el paso a producción (main) se gestiona mediante Pull Requests (ej. Pull request #10), lo que permite una revisión final del código antes de la entrega definitiva.
+
+**Roles y responsabilidades**
+
+**La gestión del repositorio es una responsabilidad compartida, fomentando la colaboración activa:**
+
+* **Desarrollo individual:** Cada integrante (Aldo, Juan, Mariano, Mili y Nicolás) es responsable de gestionar su propia rama, asegurar que el código subido cumpla con los requerimientos de la issue asignada en el Sprint Backlog y redactar commits claros según las convenciones.
+
+* **Integración y Revisión:** Todo el equipo participa en la resolución de posibles conflictos al momento de integrar las ramas individuales hacia development.
+
+* **Gestión de Releases:** La aprobación de los Pull Requests hacia la rama main y la actualización de archivos clave como el README.md o el CHANGELOG.md se realizan de manera coordinada para asegurar que la versión de producción esté siempre documentada y estable.
+
 
 ## 4. Changelog
 

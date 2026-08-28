@@ -19,7 +19,7 @@ main
     ├── rama-mili
     └── rama-nicolas
 ```
-## 3. Estructura del Trabajo Documentada    
+## 3. Estructura de Trabajo Documentada    
 
 ### Estrategia de ramas utilizada
 

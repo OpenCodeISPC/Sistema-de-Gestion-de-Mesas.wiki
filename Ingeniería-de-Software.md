@@ -21,7 +21,7 @@ main
 ```
 ## 3. Estructura del Trabajo Documentada    
 
-**Estrategia de ramas utilizada**
+### Estrategia de ramas utilizada
 
 Para el desarrollo del Sistema de Gestión de Mesas para Bares (SGMB), adoptamos una estrategia híbrida basada en Git Flow combinada con Feature Branching (por desarrollador). Esta estructura se compone de la siguiente manera:
 
@@ -33,7 +33,7 @@ Para el desarrollo del Sistema de Gestión de Mesas para Bares (SGMB), adoptamos
 
 **Justificación:** Esta estrategia es altamente adecuada para nuestro equipo de cinco integrantes porque permite que cada desarrollador trabaje en sus tareas asignadas sin generar conflictos directos con el código de sus compañeros. Al centralizar la integración en development, el equipo puede probar la compatibilidad de los cambios antes de exponerlos en la rama main, asegurando la estabilidad del proyecto.
 
-**Convenciones acordadas por el equipo**
+### Convenciones acordadas por el equipo
 
 Para mantener el orden y la legibilidad en el repositorio, se establecieron las siguientes pautas:
 
@@ -49,7 +49,7 @@ Para mantener el orden y la legibilidad en el repositorio, se establecieron las 
 
 **Proceso de revisión e integración:** El flujo de trabajo exige que los desarrolladores suban sus cambios a sus ramas individuales. Luego, se realiza un merge hacia la rama development para integrar el trabajo del sprint. Finalmente, el paso a producción (main) se gestiona mediante Pull Requests (ej. Pull request #10), lo que permite una revisión final del código antes de la entrega definitiva.
 
-**Roles y responsabilidades**
+### Roles y responsabilidades
 
 **La gestión del repositorio es una responsabilidad compartida, fomentando la colaboración activa:**
 

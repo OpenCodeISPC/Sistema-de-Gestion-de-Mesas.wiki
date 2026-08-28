@@ -5,20 +5,8 @@ Este es el flujo pensado para el proyecto desde que el mozo visualiza o abre una
 <img width="1920" height="1080" alt="diagrama de flujo" src="https://github.com/user-attachments/assets/1a6ca70e-b780-4878-bdb8-40bbcb3e6238" />
 
 ## 2-  Diagrama de Gantt - SGMB
-gantt
-    dateFormat  YYYY-MM-DD
-    title Cronograma de Trabajo - Agosto
-    
-    section Análisis y Diseño
-    Documento de requisitos funcionales   :done, req, 2026-08-01, 2026-08-10
-    Wireframes de baja fidelidad          :done, wire, 2026-08-05, 2026-08-15
+<img width="1980" height="1499" alt="diagrama_gantt_anual" src="https://github.com/user-attachments/assets/919cedb7-d8e7-4d63-8289-8fbab9b55ae5" />
 
-    section Desarrollo e Integración
-    API y frontend integrados             :active, api, 2026-08-10, 2026-08-25
-    Actualización del diagrama de Gantt   :done, gantt_up, 2026-08-20, 2026-08-26
-
-    section Hitos / Próxima Entrega
-    Dockerización básica en desarrollo    :crit, dock, 2026-08-24, 2026-08-31
 
 ## 3- Product Backlog
 

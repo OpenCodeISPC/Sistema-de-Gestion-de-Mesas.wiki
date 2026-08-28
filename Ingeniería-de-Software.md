@@ -10,6 +10,7 @@ El desarrollo se organiza mediante ramas para facilitar el trabajo colaborativo 
 
 ### Estructura de ramas
 
+```text
 main
 └── development
     ├── rama-aldo

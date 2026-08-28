@@ -239,7 +239,7 @@ y este proyecto adhiere a [Semantic Versioning](https://semver.org/lang/es/).
 
 ---
 
-### ¡Los siguientes actualizaciones serán reflejadas en el changelog directamente.!
+### ¡Las siguientes actualizaciones serán reflejadas en el changelog, directamente.!
 
 
 

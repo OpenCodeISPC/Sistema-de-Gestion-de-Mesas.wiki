@@ -1,6 +1,6 @@
 #  Gestion de Configuración y Desarrollo Colaborativo:
 
-4. # Changelog
+4. ## Changelog
 
 Todos los cambios notables en este proyecto serán documentados en este archivo.
 

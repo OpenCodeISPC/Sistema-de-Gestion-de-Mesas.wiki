@@ -25,7 +25,7 @@ main
 
 Para identificar las versiones del sistema Utilizamos el método MAJOR.MINOR.PATCH para versionar el proyecto en sus diferentes etapas y avances 
 
-de esta manera utilizamos MAJOR.MINOR.PATCH para asignar los diferentes progresos del proyecto:
+de esta manera utilizamos este método para asignar los diferentes progresos del proyecto:
 
 0.1.0 → primera etapa de desarrollo
 

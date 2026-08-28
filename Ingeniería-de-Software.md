@@ -104,6 +104,8 @@ y este proyecto adhiere a [Semantic Versioning](https://semver.org/lang/es/).
 
 ---
 
+### ¡Los siguientes actualizaciones serán reflejadas en el changelog directamente.!
+
 
 
 ### Proyecto ABP de Ingeniería: [ABP](https://docs.google.com/document/d/1x0-mv3Ve0S-nOoDIuReqDb19OSUH32nm/edit?usp=sharing&ouid=102042559104055128869&rtpof=true&sd=true)

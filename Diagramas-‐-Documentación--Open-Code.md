@@ -54,7 +54,7 @@ Pantalla de gestión de pedidos por mesa: catálogo de productos, pedido actual,
 <img width="965" height="600" alt="image" src="https://github.com/user-attachments/assets/6b9eaa38-fbe6-4388-a8ee-61b1bc29a6f6" />
 
 
-## 10- Documentación de Interfaz (Sprint 2)
+## 10- Documentación de la Interfaz de Usuario (Sprint 2)
 
 *Documentación ampliada de la interfaz correspondiente a la Evidencia 4 (Sprint 2). El ítem **9- Estructura del Frontend** más arriba corresponde a la versión inicial de wireframes del Sprint 1.*
 

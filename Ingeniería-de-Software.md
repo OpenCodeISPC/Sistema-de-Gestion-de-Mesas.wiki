@@ -19,6 +19,141 @@ main
     ├── rama-mili
     └── rama-nicolas
 ```
+## 2. Plan de Gestión De la Configuración
+
+### Criterio de versionado del producto
+
+Para identificar las versiones del sistema Utilizamos el método MAJOR.MINOR.PATCH para versionar el proyecto en sus diferentes etapas y avances 
+
+de esta manera utilizamos MAJOR.MINOR.PATCH para asignar los diferentes progresos del proyecto:
+
+0.1.0 → primera etapa de desarrollo
+
+0.2.0 → nuevas funcionalidades
+
+0.2.1 → corrección de errores
+
+0.3.0 → más funcionalidades
+
+1.0.0 → primera versión estable
+
+### donde:
+
+MAJOR: representa cambios significativos que pueden implicar modificaciones importantes en la arquitectura o funcionamiento general del sistema.
+
+MINOR: representa la incorporación de nuevas funcionalidades o módulos manteniendo la compatibilidad general del sistema.
+
+PATCH: representa correcciones, mejoras menores o solución de errores que no modifican significativamente las funcionalidades existentes.
+
+Durante el desarrollo cotidiano, las modificaciones individuales no constituyen necesariamente una nueva versión oficial del producto. Estas modificaciones son registradas mediante commits dentro de las ramas de trabajo correspondientes.
+
+### Componentes que conforman el producto
+
+El Sistema de Gestión de Mesas para Bares está compuesto por diferentes elementos Entre los principales componentes se encuentran:
+
+El código fuente de la aplicación
+
+Este código corresponde a los archivos necesarios para implementar funcionalidades al sistema. Dentro de estos componentes se encuentran las vistas, módulos y funcionalidades relacionadas con la operación del establecimiento.
+
+
+### Incluye:
+
+- Código del frontend.
+
+- Componentes de la interfaz de usuario.
+
+- Servicios.
+
+- Modelos.
+
+- Controladores.
+
+- Código correspondiente a la lógica del sistema.
+
+- Archivos relacionados con la comunicación entre frontend y backend.
+
+Todo cambio realizado sobre el código deberá ser registrado mediante el sistema de control de versiones.
+
+### Interfaz de usuario
+
+La interfaz gráfica es otro elemento importante de configuración del sistema. Incluye los archivos correspondientes a:
+
+Estructura de las páginas y componentes.
+
+Hojas de estilo.
+
+Elementos visuales.
+
+Iconografía.
+
+Diseño responsive para distintos dispositivos.
+
+Estos elementos permiten construir la interfaz utilizada por los mozos y demás usuarios del sistema para interactuar con las mesas, pedidos y servicios del establecimiento.
+
+### Componentes y módulos funcionales
+
+Los diferentes módulos o secciones funcionales del sistema también forman parte de los elementos de configuración.
+
+
+Entre ellos se encuentran:
+
+- Autenticación: Gestión del acceso de usuarios al sistema 
+
+- Dashboard: Muestra las 4 principales vistas del programa para navegar
+
+- Mesas: Administración del estado y situación de las mesas del establecimiento
+
+- Reservas: Permite reservar una mesa de ser necesario
+
+- Pedidos: es la pestaña de administración de comandas y pedidos 
+
+- Cocina: Visualización y gestión de pedidos de cocina
+
+- Bar: Visualización y gestión de pedidos correspondientes al bar
+
+- Productos: Administración de productos disponibles
+
+- Caja: Gestión relacionada con cobros y cierre de operaciones
+
+### Documentación
+La documentación generada durante el proyecto también forma parte de los elementos sujetos a gestión de configuración.
+
+
+Entre ella se encuentran:
+
+- Documentación del proyecto.
+
+- Evidencias académicas.
+
+- Plan de Gestión de la Configuración.
+
+- Documentación relacionada con las funcionalidades desarrolladas.
+
+- Información necesaria para la instalación, ejecución o mantenimiento del sistema.
+### Organización de los componentes en el repositorio
+
+Se organiza como lo mencionamos en el punto 1 y punto 3 de este mismo documentos
+
+### Criterio para establecer una línea base (Baseline)
+
+Nuestro grupo utilizó para establecer la línea de base del proyecto los siguientes criterios:
+
+
+- Las funcionalidades incluidas se encuentren integradas correctamente.
+
+- Los cambios hayan sido incorporados previamente a la rama correspondiente de integración.
+
+- No existan errores críticos conocidos que impidan el funcionamiento del sistema.
+
+- La versión pueda ejecutarse y demostrar las funcionalidades previstas para esa etapa del proyecto.
+
+- El equipo considera que dicha versión representa un estado estable del desarrollo.
+
+Una vez establecida una línea base, ésta se convierte en un punto de referencia controlado del proyecto.
+De esta manera, nosotros como equipo de desarrollo podemos conservar una referencia clara de los diferentes estados alcanzados por el SGMB durante su desarrollo.
+
+
+
 ## 3. Estructura de Trabajo Documentada    
 
 ### Estrategia de ramas utilizada

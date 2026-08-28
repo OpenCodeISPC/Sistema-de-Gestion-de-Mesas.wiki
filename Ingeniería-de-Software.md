@@ -1,5 +1,23 @@
 #  Gestion de Configuración y Desarrollo Colaborativo:
 
+## 1. Repositorio de control de versiones
+
+El proyecto utiliza **Git** como sistema de control de versiones y **GitHub** como plataforma de alojamiento del repositorio.
+
+El equipo utiliza el repositorio para gestionar el código fuente y realizar un seguimiento de los cambios realizados durante el desarrollo. Cada integrante participa mediante commits asociados a las funcionalidades y tareas asignadas.
+
+El desarrollo se organiza mediante ramas para facilitar el trabajo colaborativo y permitir la integración de los cambios realizados por los diferentes integrantes.
+
+### Estructura de ramas
+
+main
+└── development
+    ├── rama-aldo
+    ├── rama-juan
+    ├── rama-mariano
+    ├── rama-mili
+    └── rama-nicolas
+
 4. ## Changelog
 
 Todos los cambios notables en este proyecto serán documentados en este archivo.

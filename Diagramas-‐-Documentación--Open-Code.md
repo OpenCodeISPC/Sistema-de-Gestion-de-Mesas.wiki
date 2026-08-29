@@ -5,7 +5,8 @@ Este es el flujo pensado para el proyecto desde que el mozo visualiza o abre una
 <img width="1920" height="1080" alt="diagrama de flujo" src="https://github.com/user-attachments/assets/1a6ca70e-b780-4878-bdb8-40bbcb3e6238" />
 
 ## 2-  Diagrama de Gantt - SGMB
-<img width="1980" height="1499" alt="diagrama_gantt_anual" src="https://github.com/user-attachments/assets/919cedb7-d8e7-4d63-8289-8fbab9b55ae5" />
+<img width="1296" height="831" alt="diagrama-gantt" src="https://github.com/user-attachments/assets/37f38217-e528-42d0-bd94-e539a6b2e7c0" />
+
 
 
 ## 3- Product Backlog

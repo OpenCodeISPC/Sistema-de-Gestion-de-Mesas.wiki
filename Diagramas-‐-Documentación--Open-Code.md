@@ -256,6 +256,7 @@ Bootstrap Icons (`bi bi-*`) en todos los módulos: `bi-grid-3x3-gap` (mesas), `b
 
 <img width="1159" height="543" alt="image" src="https://github.com/user-attachments/assets/82aca459-2b00-4356-9184-0d3149baed49" />
 
+[Link al Figma](https://www.figma.com/design/DT6vLvqKOqrqhiutLIfKb6/Wireframe---SGMB?node-id=0-1&t=b5mi4XejQmR1nkdL-1)
 
 ## 11- Requerimientos
  Funcionales: 

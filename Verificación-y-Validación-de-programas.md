@@ -1,0 +1,1 @@
+## Plan de Pruebas: [Plantilla](https://docs.google.com/document/d/1tBYYgWhB_-sMCHVJ_v5IUFg3qJlyPA2J/edit)

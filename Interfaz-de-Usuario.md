@@ -1,5 +1,5 @@
 
-## 9- Estructura del Frontend (Sprint 1)
+## 1- Estructura del Frontend (Sprint 1)
 
 Wireframes de las principales pantallas del sistema, contemplando los breakpoints de Mobile, Tablet y Desktop.
 
@@ -19,7 +19,7 @@ Pantalla de gestión de pedidos por mesa: catálogo de productos, pedido actual,
 <img width="965" height="600" alt="image" src="https://github.com/user-attachments/assets/6b9eaa38-fbe6-4388-a8ee-61b1bc29a6f6" />
 
 
-## 10- Documentación de la Interfaz de Usuario (Sprint 2)
+## 2- Documentación de la Interfaz de Usuario (Sprint 2)
 
 *Documentación ampliada de la interfaz correspondiente a la Evidencia 4 (Sprint 2). El ítem **9- Estructura del Frontend** más arriba corresponde a la versión inicial de wireframes del Sprint 1.*
 
@@ -36,7 +36,7 @@ Pantalla de gestión de pedidos por mesa: catálogo de productos, pedido actual,
 
 Estructura por carpetas: `features/` (auth, home/dashboard, mesas, mesas/pedidos, comandas, caja, producto), `layouts/` (navbar, footer), `guards/`, `interceptors/`, `services/`, `models/`.
 
-### Guía de estilos (Design Kit)
+## 3- Guía de estilos (Design Kit)
 
 #### Paleta de colores
 
@@ -132,7 +132,7 @@ Bootstrap Icons (`bi bi-*`) en todos los módulos: `bi-grid-3x3-gap` (mesas), `b
 | ≤ 768px | Mobile: sidebar oculto, cards a 1 columna, tabs a ancho completo |
 | ≤ 480px | Mobile pequeño: se ocultan estados secundarios, íconos más chicos |
 
-### Pantallas del sistema (Wireframes)
+## 4- Pantallas del sistema (Wireframes)
 
 
 #### 1. Login (Inicio de sesión)

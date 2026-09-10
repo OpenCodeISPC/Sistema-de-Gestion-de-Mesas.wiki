@@ -1,6 +1,6 @@
 # Interesados externos
 
-Dueños/Administradores de bares medianos y pequeños
+En nuestro caso los interesados en este proyecto serian Dueños/Administradores de bares medianos y pequeños
 
  * Buscan optimizar costos y ver estadísticas.
 

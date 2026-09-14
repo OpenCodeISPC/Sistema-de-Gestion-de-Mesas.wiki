@@ -1,6 +1,6 @@
 A continuacion se podran encontrar los siguientes documentos de VyV del grupo Open Code: 
 
-## 1 - Plan de Pruebas: [Plan](https://docs.google.com/document/d/1JUtgVj_ohKm7VBDROwaLa3D21s8Y5I2QSbmfAcZgP8Y/edit?tab=t.0
+## 1 - Plan de Pruebas: [Plan](https://docs.google.com/document/d/1JUtgVj_ohKm7VBDROwaLa3D21s8Y5I2QSbmfAcZgP8Y/edit?tab=t.0)
 
 ## 2- Plantilla de Plan de Pruebas: [Plantilla](https://docs.google.com/document/d/1tBYYgWhB_-sMCHVJ_v5IUFg3qJlyPA2J/edit)
 

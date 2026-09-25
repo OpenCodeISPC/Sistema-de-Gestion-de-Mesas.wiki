@@ -1,11 +1,12 @@
-#  Gestion de Configuración y Desarrollo Colaborativo:
+
+# Sprint 3: Evidencia 4
+
+##   Gestion de Configuración y Desarrollo Colaborativo:
 
 ### Proyecto ABP de Ingeniería: [ABP](https://docs.google.com/document/d/1x0-mv3Ve0S-nOoDIuReqDb19OSUH32nm/edit?usp=sharing&ouid=102042559104055128869&rtpof=true&sd=true)
 
-### Anexo del Modelo de Proyecto ABP: [Anexo ABP-Ingenieria](https://docs.google.com/document/d/1MEOSRHqZEY0u-BcXLE0YWIfVQBtldGPWultHruejjTQ/edit?tab=t.0)
-
 ## 1. Repositorio de control de versiones
-
+``
 El proyecto utiliza **Git** como sistema de control de versiones y **GitHub** como plataforma de alojamiento del repositorio.
 
 El equipo utiliza el repositorio para gestionar el código fuente y realizar un seguimiento de los cambios realizados durante el desarrollo. Cada integrante participa mediante commits asociados a las funcionalidades y tareas asignadas.
@@ -156,8 +157,6 @@ Nuestro grupo utilizó para establecer la línea de base del proyecto los siguie
 Una vez establecida una línea base, ésta se convierte en un punto de referencia controlado del proyecto.
 De esta manera, nosotros como equipo de desarrollo podemos conservar una referencia clara de los diferentes estados alcanzados por el SGMB durante su desarrollo.
 
-
-
 ## 3. Estructura de Trabajo Documentada    
 
 ### Estrategia de ramas utilizada
@@ -241,8 +240,227 @@ y este proyecto adhiere a [Semantic Versioning](https://semver.org/lang/es/).
 
 - Actualización de los estilos CSS globales y variables de diseño (colores, tipografía).
 
+### ¡Las siguientes actualizaciones serán reflejadas en el changelog, directamente.!
+--- 
+
+# Sprint 4: Evidencia 5
+
+## Anexo del Modelo de Proyecto ABP:
+
+# 1 - Modelo de calidad
+
+Para seleccionar el modelo de calidad aplicable a **SGMB** se aplicaron los cuatro Criterios de Selección de un Modelo de Calidad vistos en clase: Tipo y Contexto del Sistema, Madurez del Equipo y la Organización, Requerimientos del Cliente y Mercado, y Ciclo de Vida y Metodología de Desarrollo.
+
+* **Respecto al Criterio 1:** SGMB es un sistema no crítico: gestiona mesas, pedidos y consumos en un bar, y una falla no compromete vidas ni pérdidas millonarias como sí ocurriría en sistemas médicos, aeronáuticos o bancarios. Según este criterio, en este tipo de contexto se debe priorizar la velocidad de entrega y la usabilidad por sobre el rigor regulatorio extremo, lo cual orienta la elección hacia un enfoque ágil antes que hacia modelos exhaustivos pensados para sistemas críticos.
+
+* **Respecto al Criterio 2:** El equipo es un grupo estudiantil sin procesos organizacionales formalizados ni historial de auditorías de madurez (equivalente, en términos de CMMI, a un nivel inicial). Adoptar un modelo como CMMI o ISO 9001 implicaría un salto de madurez no alcanzable en este contexto y generaría burocracia sin valor real; el paso alcanzable y coherente con la madurez actual del equipo es formalizar y reforzar las prácticas ágiles que ya se vienen aplicando (Scrum, Definition of Done, code review obligatorio).
+
+* **Respecto al Criterio 3:** SGMB es un proyecto académico sin un cliente externo que exija certificación ISO 9001 ni cumplimiento de normativas regulatorias como GDPR, lo que refuerza que un modelo de proceso/madurez orientado a certificación no es pertinente en este caso.
+
+* **Respecto al Criterio 4:** El ciclo de vida y la metodología de desarrollo de SGMB son explícitamente ágiles: el equipo trabaja con Scrum en sprints de 3 semanas, con ramas individuales que se integran a development únicamente mediante Pull Request y code review obligatorio, y con una Definition of Done formal que condiciona el cierre de cada tarea. Este criterio indica que, para startups y proyectos ágiles, corresponden "enfoques integrados como Built-in Quality y automatización" en lugar de modelos de proceso tradicionales.
+
+Los cuatro criterios convergen en la misma conclusión: se descartan **ISO 9001** y **CMMI** por estar diseñados para certificar o auditar la madurez de organizaciones establecidas, algo desproporcionado para un sistema no crítico desarrollado por un equipo estudiantil sin cliente que lo exija. Se selecciona, en cambio, la **combinación del Modelo Ágil de Calidad (Built-in Quality)** con el **modelo de producto ISO/IEC 25010**.
+
+El **Modelo Ágil de Calidad** define el mecanismo por el cual la calidad se construye sprint a sprint —mediante la Definition of Done ya implementada, el code review obligatorio en cada Pull Request y la validación continua antes de integrar a `development`— en lugar de verificarse recién al final del desarrollo, algo coherente tanto con el Criterio 1 (priorizar velocidad de entrega) como con el Criterio 2 (un paso de madurez alcanzable para el equipo). 
+
+El modelo **ISO/IEC 25010** aporta, por su parte, las características de producto concretas y medibles que ese proceso ágil debe garantizar en cada incremento: Seguridad (autenticación OAuth con Google/GitHub), Compatibilidad (integración entre PostgreSQL y MongoDB, y comunicación en tiempo real vía Django Channels/WebSockets), Fiabilidad y Portabilidad (despliegue contenerizado con Docker), entre otras.
+
+Esta combinación resulta la más pertinente para SGMB porque cubre simultáneamente el **qué** (los atributos de calidad medibles del sistema, definidos por ISO/IEC 25010) y el **cómo** (el proceso ágil concreto mediante el cual el equipo los garantiza en cada sprint, definido por el Modelo Ágil de Calidad), ajustándose de forma proporcional al tipo de sistema, a la madurez real del equipo y a la metodología de desarrollo efectivamente utilizada.
+
 ---
 
-### ¡Las siguientes actualizaciones serán reflejadas en el changelog, directamente.!
+# 2 - Atributos de calidad prioritarios (ISO/IEC 25010)
+
+| Característica ISO/IEC 25010 | Breve Definición | Ejemplo aplicado y verificable en el SGMB |
+| :--- | :--- | :--- |
+| **Usabilidad** | Capacidad del producto software para ser entendido, aprendido, usado y resultar atractivo para el usuario bajo condiciones específicas de uso. | **Aplicación:** Interfaz de usuario desarrollada en Angular optimizada para pantallas táctiles de móviles y tablets utilizadas por el personal de salón.<br><br>**Verificación:** Mediante pruebas e inspección de usabilidad en dispositivos reales, validando que un mozo nuevo logre operar el sistema de forma independiente tras una capacitación máxima de 15 minutos (cumpliendo los requerimientos `RNF03` y `RNF05`). |
+| **Eficiencia de Desempeño** | Rendimiento del sistema frente a la cantidad de recursos utilizados, incluyendo los tiempos de respuesta, procesamiento y latencia de red. | **Aplicación:** Sincronización en tiempo real del estado de comandas y mesas entre el salón, la cocina y la barra mediante WebSockets (Django Channels).<br><br>**Verificación:** Ejecución de pruebas de estrés y concurrencia básica con Apache JMeter para certificar que el mapa de mesas carga en menos de 2 segundos (`RNF02`) y cada acción se procesa en menos de 3 (`RNF06`). |
+| **Fiabilidad** | Capacidad del sistema para mantener un nivel de rendimiento especificado, tolerar fallos y recuperar datos tras interrupciones. | **Aplicación:** Ecosistema desplegado en contenedores Docker con persistencia híbrida (PostgreSQL para transacciones críticas y MongoDB para auditoría de eventos) para garantizar la integridad de pedidos y pagos.<br><br>**Verificación:** Control de estabilidad del entorno Docker local y simulación de fallos para constatar que no se pierden comandas activas, cumpliendo el `RNF04` que exige una disponibilidad mínima del 99% en el horario de operación. |
+
+### Justificación para el Contexto del Proyecto
+
+En el desarrollo de una solución para el sector gastronómico como el SGMB, el entorno de trabajo exige velocidad, precisión y tolerancia cero a la inestabilidad. Estos tres atributos son fundamentales frente a otras características del modelo por las siguientes razones operativas y de negocio:
+
+* **Usabilidad como barrera de adopción:** La rotación de personal en gastronomía es frecuente. Si la aplicación resulta confusa o requiere múltiples clics para cargar una comanda en un celular, el mozo perderá tiempo frente al cliente. Al ser tu rol específico el de QA/Tester orientado a dispositivos móviles, validar que la navegación y la paleta de colores sean instintivas es prioritario para asegurar la viabilidad del MVP.
+* **Eficiencia de Desempeño para garantizar el "Tiempo Real":** El valor diferencial de esta herramienta es eliminar los viajes manuales del mozo a la cocina. Si los tiempos de respuesta se degradan o los eventos por WebSockets sufren latencia, el cocinero recibirá el pedido tarde y el salón perderá la sincronización, generando cuellos de botella que anulan la promesa tecnológica del producto.
+* **Fiabilidad operativa crítica:** A diferencia de sistemas de uso esporádico, una caída del sistema durante un horario pico de servicio (ej. un sábado a la noche) paraliza por completo el restaurante. La incapacidad temporal de procesar un cobro en la caja o la pérdida de comandas en tránsito por una falla de la base de datos se traduce en un impacto económico directo y una pésima experiencia para el comensal.
+
+---
+
+# 3 - Code review
+
+### 3.1 Revisión
+
+La revisión se enfoca específicamente en la implementación de la arquitectura backend en Django / DRF / Django Channels y la arquitectura frontend en Angular.
+
+Se destaca la organización modular del repositorio, el uso de patrones modernos en Angular, el manejo de transacciones atómicas y la comunicación en tiempo real mediante WebSockets. A continuación, se detallan las fortalezas técnicas y los hallazgos puntuales de refactorización en el código base.
+
+---
+
+### 3.2 Análisis del Backend (Django & DRF)
+
+#### Puntos Fuertes
+
+* **Modelo de Usuario Personalizado:** Consiste en crear un sistema de usuarios completamente personalizado en Django, asegurando un control total sobre los datos de autenticación y la estructura de permisos desde las bases del framework. Se utiliza el correo electrónico como identificador único en el campo `USERNAME_FIELD` y se garantiza la seguridad de las credenciales mediante hashing gestionado por `UsuarioManager`.
+* **Separación de Serializadores:** Uso estratégico de serializadores diferenciados para operaciones de lectura y escritura. La implementación de componentes como `PagoReadSerializer` frente a `PagoWriteSerializer` optimiza la transferencia de datos anidados en peticiones GET sin comprometer el rendimiento de las operaciones POST o PUT.
+* **Integridad Transaccional:** Aplicación del decorador `transaction.atomic()` en el método `perform_create` de `PagoViewSet`. Esto asegura que el registro del cobro, el cambio de estado del pedido a `CERRADO` y la transición de la mesa a estado `LIBRE` se ejecuten como una unidad lógica indivisible.
+* **Arquitectura de Eventos Asíncronos:** Gestión eficaz de señales de Django (`post_save`) para la emisión automática de eventos vía WebSockets. La integración con un broker de Redis y el uso de `PedidoConsumer` permiten una sincronización fluida con el cliente.
+
+#### Hallazgos y Áreas de Mejora (Backend)
+
+* **Estado HTTP Incorrecto en Eliminación de Mesas:**
+  * **Ubicación:** `backend/mesas/views.py` en el método `MesaDetailAPIView.delete`.
+  * **Detalle:** Al ejecutar `mesa.delete()`, la vista responde con `status.HTTP_400_BAD_REQUEST` tras una eliminación correcta.
+  * **Recomendación:** Corregir el código de respuesta a `status.HTTP_204_NO_CONTENT`.
+
+* **Duplicidad de Modelos de Datos:**
+  * **Ubicación:** `backend/comandas/models.py` y `backend/pedidos/models.py`.
+  * **Detalle:** El modelo `Comanda` duplica campos de cabecera (`numero_mesa`, `numero_pedido`), mientras que `Pedido` maneja la estructura real de ítems.
+  * **Recomendación:** Derivar las comandas directamente de los eventos de `Pedido` para evitar descalces de datos entre cocina y salón.
+
+---
+
+### 3.3 Análisis del Frontend (Angular)
+
+#### Puntos Fuertes
+
+* **Uso de Angular Signals y Estado Reactivo:** Adopción del esquema de reactividad de Angular (`signal()`, `computed()`, `effect()`) para calcular métricas y filtros sin sobrecargar el ciclo de detección de cambios.
+* **Actualización Optimista (Optimistic UI):** El módulo de Comandas emplea una estrategia de actualización inmediata en la interfaz. Al desplazar tarjetas entre columnas, la UI se actualiza preventivamente; en caso de error en la comunicación con la API, el sistema realiza un rollback automático al estado previo.
+* **Integración de WebSockets con Signals:** El servicio `WebsocketService` actúa como puente entre los mensajes del canal `ws/pedidos/` y la señal `ultimoEvento`, permitiendo una arquitectura desacoplada donde los componentes reaccionan a datos en tiempo real de forma reactiva.
+* **Diseño Modular y Estructura CSS:** Aplicación de una metodología de diseño consistente basada en prefijos `sgmb-*` y nomenclatura BEM (Block Element Modifier), asegurando la escalabilidad del estilo visual y la adaptabilidad responsiva.
+
+#### Hallazgos y Áreas de Mejora (Frontend)
+
+* **Hardcodeo de URLs de Servicios:**
+  * **Ubicación:** Servicios de caja, producto, websocket, comandas, mesa y pedido.
+  * **Detalle:** La URL base (`http://localhost:8000/api/`) está declarada como cadena de texto fija en cada archivo.
+  * **Recomendación:** Extraer los endpoints hacia `src/environments/environment.ts` para habilitar despliegues dinámicos.
+
+* **Definición Incompleta de Interceptores y Guards:**
+  * **Ubicación:** Archivos `auth-guard.ts` y `auth-interceptor.ts`.
+  * **Detalle:** `authGuard` permite el acceso incondicional (`return true`) y `authInterceptor` no adjunta la cabecera `Authorization: Bearer <token>`.
+  * **Recomendación:** Implementar la comprobación activa de tokens en el guardián de rutas e implementar la inyección automática de credenciales JWT en el interceptor para todas las solicitudes salientes.
+
+---
+
+# 4 - Revisión de requerimientos
+
+**Historia de Usuario incompleta, ambigua:**  
+`US09: Como administrador- Quiero poder iniciar sesión en el sistema.`
+
+**Link:**  
+[https://github.com/OpenCodeISPC/Sistema-de-Gestion-de-Mesas/issues/25](https://github.com/OpenCodeISPC/Sistema-de-Gestion-de-Mesas/issues/25)
+
+### Justificación:
+
+Esta US está incompleta, es ambigua y no es testable ya que carece de los siguientes conceptos:
+
+### ANTES: 
+
+* **Incumple el formato completo:** Aunque menciona el rol ("administrador"), le falta especificar claramente la acción y el beneficio esperado en una sola oración estructurada.
+* **Ambigüedad:** No define qué credenciales se utilizan (¿correo y contraseña?, ¿nombre de usuario?), ni qué validaciones de seguridad o manejo de errores existen (¿qué sucede si los datos son incorrectos o el usuario está inactivo?).
+* **Falta de verificabilidad:** Al no tener criterios de aceptación, es imposible para el equipo de testing o desarrollo saber exactamente cuándo dar la historia por terminada (no se puede escribir un test automatizado a partir de esta descripción vaga).
+
+Para que **NO** sea ambigua, sea verificable y completa la US debería estar redactada con los siguientes conceptos:
+* **Estructura correcta de User Story:** Como [rol], quiero [acción], para [beneficio].
+* **Criterios de aceptación (Gherkin):** Definir escenarios de éxito y de error mediante la estructura *Dado / Cuando / Entonces* para que el requerimiento sea 100% testeable.
+
+### DESPUÉS:
+
+**Título:** Como administrador - Quiero poder iniciar sesion en el sistema
+
+**Descripción:**  
+Como administrador del sistema, quiero poder dar de alta a un nuevo usuario completando sus datos personales y asignándole un rol, para garantizar el control de acceso a la plataforma.
+
+**Campos requeridos:**
+* Nombre
+* Apellido
+* Email (único)
+* Contraseña
+* Rol (ej: Administrador, Mozo, Cocinero)
+
+**Criterios de Aceptación:**
+
+* **Escenario 1 (Registro exitoso):**
+  * **Dado** que el administrador está en la sección de gestión de usuarios,
+  * **Cuando** completa todos los campos obligatorios con datos válidos y presiona "Guardar",
+  * **Entonces** el sistema almacena el usuario de forma segura y muestra un mensaje de éxito.
+
+* **Escenario 2 (Error por email duplicado):**
+  * **Dado** que se intenta registrar un correo ya existente,
+  * **Cuando** se envía el formulario,
+  * **Entonces** el sistema rechaza la operación y muestra un aviso de error.
+
+
+---
+
+# 5 - Auditoría interna simplificada
+
+### Informe de Auditoría Interna de Gestión de la Configuración
+
+* **Proyecto:** Sistema de Gestión de Mesas Para Bares (SGMB)
+* **Objeto de auditoría:** Repositorio control de versiones, Estructura de trabajo documentada, Changelog, Pull Requests
+
+---
+
+### Repositorio y control de versiones
+
+#### Evaluación de Ramas de Trabajo
+
+Se verificó el cumplimiento del formato de nombres definidos en el Plan de Gestión de la Configuración (`main/…`, `development/…`, `ramas-individuales/…`).
+
+| Criterio de Ramas | Cantidad de Ramas | Porcentaje |
+| :--- | :---: | :---: |
+| Ramas que respetan el prefijo y formato | 7 | 100% |
+| Ramas fuera de convención | 0 | 0% |
+| **Total de ramas analizadas** | **7** | **100%** |
+
+#### Auditoría de Pull Requests
+
+**Integración de la Línea Base (`development` → `main`)**
+
+| ID/PR | Versión | Requisitos | Aprobación | Estado |
+| :--- | :--- | :--- | :---: | :--- |
+| **PR#01** | `v0.1.0` | Integración limpia, sin errores conocidos | Sí | Aprobado 100% |
+
+#### Auditoría de Commits por Autor (`development`)
+
+Análisis del cumplimiento de la convención de mensajes de commit por integrante.
+
+| Autor | Commits | Formato correcto | Formato incorrecto | Cumplimiento (%) |
+| :--- | :---: | :---: | :---: | :---: |
+| **AAMinoldo** | 41 | 37 | 4 | 90.2% |
+| **J I Moreno** | 28 | 23 | 5 | 82.1% |
+| **N F Minoldo** | 13 | 9 | 4 | 69.2% |
+| **M Casarino** | 4 | 4 | 0 | 100% |
+| **M Cabrera** | 4 | 4 | 0 | 100% |
+| **Totales** | **90** | **77** | **13** | **85.6%** |
+
+**Nota aclaratoria sobre la participación:**  
+De común acuerdo en el equipo, la auditoría focalizó el control estricto sobre las integraciones a la rama principal. La diferencia en el volumen de commits entre integrantes no refleja la participación real del equipo, dado que los miembros con menor cantidad de commits realizaron tareas orientadas a maquetación, diseño de UI/UX y documentación, cuyo flujo de trabajo no requiere el registro recurrente de commits individuales de código.
+
+> **Porcentaje total de inconsistencias en mensajes de commit:** 14.4% (13/90).
+
+---
+
+### Documentación y Changelog
+
+* **Documentación del Proyecto:** Se encuentra correctamente estandarizada, actualizada y accesible para todo el equipo.
+* **Historial de Cambios (`CHANGELOG.md`):** Cumple con la estructura acordada, registrando de forma precisa los avances y correcciones de la versión `v0.1.0` sin inconsistencias detectadas.
+
+---
+
+### 5. Conclusión y Oportunidades de Mejora
+
+El proceso de Gestión de la Configuración evidencia un **cumplimiento global satisfactorio**:
+
+1. Se alcanzó un **100% de alineación** en la creación de ramas y en la integración de la Línea Base (`main`).
+2. La documentación general y el Changelog cumplen completamente con los estándares.
+3. Se identificó un **14.4% de inconsistencias en los mensajes de commit**, motivado por mensajes ambiguos en la etapa de desarrollo rápido sobre `development`.
+
+**Acción de mejora:** Para la próxima etapa se propone configurar un *linter* o *hook* de pre-commit (`commitlint`) que impida confirmar mensajes fuera del estándar `tipo: descripción`.
+
+---
+
 
 

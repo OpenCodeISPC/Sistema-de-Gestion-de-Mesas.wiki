@@ -243,7 +243,9 @@ y este proyecto adhiere a [Semantic Versioning](https://semver.org/lang/es/).
 ### ¡Las siguientes actualizaciones serán reflejadas en el changelog, directamente.!
 --- 
 
-# Sprint 4: Evidencia 5
+# Evidencia 5
+
+[Link Anexo](https://docs.google.com/document/d/1MEOSRHqZEY0u-BcXLE0YWIfVQBtldGPWultHruejjTQ/edit?tab=t.0)
 
 ## Anexo del Modelo de Proyecto ABP:
 
@@ -462,5 +464,7 @@ El proceso de Gestión de la Configuración evidencia un **cumplimiento global s
 
 ---
 
+# Evidencia 6
 
+[Link Anexo](https://docs.google.com/document/d/1Id1W0wszB6IU1_5YRsGzKeuBCDkwqCCZPpl_obs2tF4/edit?tab=t.0#heading=h.xchlkg5ftltx)
 

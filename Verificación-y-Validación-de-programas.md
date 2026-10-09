@@ -44,6 +44,8 @@ Este documento detalla cómo la suite de pruebas implementada para el módulo Pr
   * Payload incompleto (faltan datos obligatorios).
   * Métodos no permitidos (Status 405).
 
+<img width="1733" height="490" alt="reporte_coverage_backend" src="https://github.com/user-attachments/assets/dda546c9-f4d4-4893-9f0b-757fb4e37256" />
+* 🔗 <b><a href="https://drive.google.com/file/d/1jZ6iwJaoUnWRAFZz6dxr952wsEyZn9M1/view?usp=sharing" target="_blank">Haz click aquí para ver/descargar el reporte HTML completo</a></b>
 </details>
 
 

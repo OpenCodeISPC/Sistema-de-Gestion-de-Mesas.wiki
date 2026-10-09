@@ -8,8 +8,7 @@ A continuacion se podran encontrar los siguientes documentos de VyV del grupo Op
 
 ## 4- Plantilla de Reportes de Bugs: [Reportes](https://docs.google.com/document/d/1cdZwnZwh8ZBCiY8yxbNXpQHoaRFHH9VI/edit)
 
-## 5- [Suite de tests del backend (DRF PostgreSQL)](Suite-de-tests-del-backend--DRF-PostgreSQL)
-
+## 5- Suite de tests del backend (DRF PostgreSQL)
 
 
 

@@ -10,6 +10,11 @@ A continuacion se podran encontrar los siguientes documentos de VyV del grupo Op
 
 ## 5- Suite de tests del backend (DRF PostgreSQL)
 
+<details>
+<summary><b>Haz clic aquí para ver el reporte de pruebas detallado</b></summary>
+
+<br>
+
 **Reporte de Pruebas Automatizadas Backend (Sprint 4)**
 
 Este documento detalla cómo la suite de pruebas implementada para el módulo Productos cumple con los requerimientos de la cátedra (AUT-BE-01 a AUT-BE-06).
@@ -26,7 +31,20 @@ Este documento detalla cómo la suite de pruebas implementada para el módulo Pr
 * **Implementación:** Se integró la librería `coverage.py`. La evidencia se exportó exitosamente utilizando el comando `coverage html`, generando el reporte visual en el directorio `htmlcov/` con el porcentaje de código backend validado.
 
 **AUT-BE-04: Cobertura de Flujo Completo (CRUD)**
+* **Implementación:** Se verificaron todos los endpoints (GET, POST, PUT, PATCH, DELETE) y se validaron los códigos de estado HTTP correspondientes a los casos felices (200 OK, 201 Created, 204 No Content).
 
+**AUT-BE-05: Autenticación, Autorización y Roles**
+* **Implementación:** Se implementó `force_authenticate` evaluando el comportamiento de la API frente a usuarios Anónimos (401), Cajeros y Administradores.
+* **Nota de Calidad:** El test `test_02_crear_producto_sin_permisos_403` demostró su valor al detectar una vulnerabilidad (Bug #007) donde usuarios con rol Cajero podían crear productos (201 en lugar de 403). La vista fue parcheada exitosamente.
+
+**AUT-BE-06: Validaciones Negativas y Edge Cases**
+* **Implementación:** Se forzaron errores de validación de negocio interceptando los Status 400 Bad Request en casos como:
+  * Precio unitario negativo.
+  * Stock negativo.
+  * Payload incompleto (faltan datos obligatorios).
+  * Métodos no permitidos (Status 405).
+
+</details>
 
 
 

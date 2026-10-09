@@ -19,7 +19,7 @@ A continuacion se podran encontrar los siguientes documentos de VyV del grupo Op
 
 Este documento detalla cómo la suite de pruebas implementada para el módulo Productos cumple con los requerimientos de la cátedra (AUT-BE-01 a AUT-BE-06).
 
-### Cumplimiento de Requerimientos (AUT-BE)
+*** Cumplimiento de Requerimientos (AUT-BE)**
 
 **AUT-BE-01: Framework de Pruebas y Arquitectura**
 * **Implementación:** Se utilizó la clase `APITestCase` nativa de Django REST Framework, aplicando el patrón AAA (Arrange, Act, Assert) en los 12 casos de prueba. Las rutas se resuelven dinámicamente mediante `reverse()`.

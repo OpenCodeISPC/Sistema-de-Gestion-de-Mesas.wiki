@@ -3,6 +3,8 @@
 Este es el flujo pensado para el proyecto desde que el mozo visualiza o abre una mesa, lo que permite controlar el salón y calcular los gastos automáticamente. Al confirmar un pedido, las comandas pasan de forma directa al área de servicio (cocina o barra), donde el mozo monitorea su estado en un mapa secundario para retirarlas cuando estén listas. Finalmente, todo el ciclo concluye con el cierre de las mesas, integrando además el control y la visualización de estas gestiones desde la administración.
 
 <img width="1920" height="1080" alt="diagrama de flujo" src="https://github.com/user-attachments/assets/1a6ca70e-b780-4878-bdb8-40bbcb3e6238" />
+<img width="962" height="445" alt="image" src="https://github.com/user-attachments/assets/d7b57b27-28d7-46f7-be4b-83c8a2fef913" />
+
 
 ## 2-  Diagrama de Gantt - SGMB
 <img width="1296" height="831" alt="diagrama-gantt" src="https://github.com/user-attachments/assets/37f38217-e528-42d0-bd94-e539a6b2e7c0" />
@@ -21,7 +23,6 @@ Este es el flujo pensado para el proyecto desde que el mozo visualiza o abre una
 <img width="1240" height="1754" alt="Diagrama mongoDB drawio_page-0001" src="https://github.com/user-attachments/assets/cc08f1b8-3842-4aa0-9f00-fe0ded320062" />
 
 ## 6- Colecciones MongoDB
-<img width="1240" height="1355" alt="Coleccion_mogoDB_page-0001" src="https://github.com/user-attachments/assets/bc6712f9-e89d-4921-a8f6-d26ca3db2dcb" />
 En la conversión del modelo relacional a MongoDB se definieron cuatro colecciones principales: Usuarios, Mesas, Productos y Pedidos.
 
 La entidad DetallePedido no se modeló como una colección independiente, sino que fue embebida dentro de la colección Pedidos mediante un arreglo de documentos denominado "detalles". Esta decisión se basa en que los detalles de un pedido no tienen sentido por sí solos y siempre se consultan junto con el pedido al que pertenecen.
@@ -29,6 +30,8 @@ La entidad DetallePedido no se modeló como una colección independiente, sino q
 Las colecciones Usuarios, Mesas y Productos se mantienen independientes porque representan entidades con ciclo de vida propio y son reutilizadas por múltiples pedidos. Por este motivo se utilizan referencias mediante ObjectId.
 
 Esta estructura aprovecha las ventajas de MongoDB al reducir la necesidad de realizar consultas complejas equivalentes a JOINs, mejorando el rendimiento y simplificando la recuperación de información relacionada con los pedidos.
+
+<img width="1240" height="1355" alt="Coleccion_mogoDB_page-0001" src="https://github.com/user-attachments/assets/bc6712f9-e89d-4921-a8f6-d26ca3db2dcb" />
 
 ## 7- Diagrama caso de Uso
 <img width="2807" height="790" alt="Diagrama de caso de uso- Open Code" src="https://github.com/user-attachments/assets/95c3ebac-c16b-4bc3-87b0-85f54ed20a83" />

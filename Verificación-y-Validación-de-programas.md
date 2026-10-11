@@ -50,5 +50,50 @@ Este documento detalla cómo la suite de pruebas implementada para el módulo Pr
 </details>
 
 
+## 6- Informe de Accesibilidad: resultados de axe-core y Lighthouse
 
+<details>
+<summary><b>Haz clic aquí para ver el reporte de pruebas detallado</b></summary>
+
+<br>
+
+**Reporte de Accesibilidad (Sprint 4)**
+
+Este documento detalla los resultados de la evaluación de accesibilidad (Nivel AA - WCAG 2.2) realizada sobre el sistema "La Única", combinando herramientas automáticas y revisión manual.
+
+**Especialista a cargo:** Nicolás Minoldo
+
+*** 1. Auditoría Automática (Lighthouse y axe-core)**
+
+**Pantalla de Login (`/`):**
+- **Resultado:** Score 95/100. Se superó ampliamente la meta establecida (>90).
+
+**Pantalla de Mesas (`/mesas`):**
+- **Resultado:** Score 95/100. El único hallazgo automático reportado fue una advertencia por contraste insuficiente de colores en ciertos elementos del texto contra el fondo.
+
+*** 2. Revisión Manual (Checklist WCAG 2.2)**
+
+**Navegación por teclado:**
+- **Hallazgo:** Se detectaron bloqueos críticos. El foco de la tecla `Tab` permite recorrer el Navbar, pero no ingresa al listado principal de mesas.
+
+**Semántica y Lectores de Pantalla:**
+- **Hallazgo:** Se identificaron botones de acción gráfica (íconos de lápiz) carentes de etiquetas ARIA, lo que impide su interpretación por tecnologías como NVDA.
+
+*** 3. Bugs Reportados**
+
+**Tickets cargados en el tablero para resolución:**
+- **[ACC-BUG] Foco de teclado inoperable para seleccionar mesas** (Falla WCAG 2.1.1)
+- **[ACC-BUG] Contraste de colores insuficiente en elementos de la interfaz** (Falla WCAG 1.4.3)
+- **[ACC-BUG] Botones de acción sin nombre accesible (íconos sin texto)** (Falla WCAG 4.1.2)
+
+**Print de pantalla mesas**
+
+<img width="728" height="733" alt="Captura de pantalla 2026-10-10 204750" src="https://github.com/user-attachments/assets/802a998c-abf4-49ff-befd-624ef8237618" />
+</br>
+
+**Print de pantalla login**
+
+<img width="724" height="728" alt="Captura de pantalla 2026-10-10 204550" src="https://github.com/user-attachments/assets/d826d4be-c931-4bc7-8dfb-b80777841e1a" />
+
+</details>
 

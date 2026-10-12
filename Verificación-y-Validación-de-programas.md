@@ -82,9 +82,9 @@ Este documento detalla los resultados de la evaluación de accesibilidad (Nivel 
 *** 3. Bugs Reportados**
 
 **Tickets cargados en el tablero para resolución:**
-- **[ACC-BUG] Foco de teclado inoperable para seleccionar mesas** (Falla WCAG 2.1.1)
-- **[ACC-BUG] Contraste de colores insuficiente en elementos de la interfaz** (Falla WCAG 1.4.3)
-- **[ACC-BUG] Botones de acción sin nombre accesible (íconos sin texto)** (Falla WCAG 4.1.2)
+- **[BUG#10] Foco de teclado inoperable para seleccionar mesas** (Falla WCAG 2.1.1)
+- **[BUG#11] Contraste de colores insuficiente en elementos de la interfaz** (Falla WCAG 1.4.3)
+- **[BUG#12] Botones de acción sin nombre accesible (íconos sin texto)** (Falla WCAG 4.1.2)
 
 **Print de pantalla mesas**
 

@@ -467,4 +467,71 @@ El proceso de Gestión de la Configuración evidencia un **cumplimiento global s
 # Evidencia 6
 
 [Link Anexo](https://docs.google.com/document/d/1Id1W0wszB6IU1_5YRsGzKeuBCDkwqCCZPpl_obs2tF4/edit?tab=t.0#heading=h.xchlkg5ftltx)
+## **1 - Modelo de madurez:**
+
+En el Nivel 3 de CMMI, los procesos están claramente documentados, estandarizados e integrados a nivel de equipo. A diferencia del Nivel 2 (donde la gestión se hace proyecto a proyecto de forma aislada), en el Nivel 3 existen guías globales, convenciones de código compartidas, herramientas homogéneas y criterios de calidad unificados que todo el grupo sigue de manera consistente. 
+
+### **1\. Plan de Gestión de la Configuración, Git Flow Estandarizado y Versionado Semántico**
+
+-   **Evidencia:** El equipo redactó y aplicó un Plan de Gestión de la Configuración formal. Se definió una estrategia de ramificación híbrida (Git Flow + Feature Branches por desarrollador) con la estructura main, development y ramas individuales nominales (rama-aldo, rama-juan, rama-mariano, rama-mili, rama-nicolas).
+-   **Justificación técnica:** Se prohibieron los commits directos sobre ramas principales. Todas las integraciones requirieron obligatoriamente la creación de Pull Requests y Code Reviews. Además, el equipo adoptó convenciones estrictas para mensajes de commit (feat:, add:, docs:, fix:), el estándar de versionado semántico SemVer (MAJOR.MINOR.PATCH) para fijar baselines (líneas base) y el mantenimiento continuo de un archivo CHANGELOG.md estructurado bajo Keep a Changelog.
+
+### **2\. Estandarización del Criterio de Calidad: Definition of Done (DoD) y Cobertura de Testing**
+
+-   **Evidencia:** El grupo definió formalmente una Definition of Done (DoD) unificada que establece los requisitos mínimos para considerar finalizada cualquier issue (cumplimiento del principio SRP, arquitectura modular en Angular, docstrings en Django, respuesta adaptativa/responsive y documentación en Wiki/README).
+-   **Justificación técnica:** Para validar la calidad, el equipo implementó pruebas automatizadas tanto en el backend (PagoApiTests, CierreCajaApiTests y AuditoriaMongoTests utilizando Django TestCase y APIClient) como en el frontend (archivos .spec.ts con Karma/Jasmine). Adicionalmente, crearon y ejecutaron una Planilla de Casos de Prueba (Test Cases) con 16 campos estandarizados (ID, precondiciones, pasos, resultado esperado, etiquetas y capturas de evidencia de ejecución) para asegurar la regresión y sanidad del sistema.
+
+### **3\. Homogeneización del Entorno de Desarrollo, Despliegue y Proceso de Auditoría**
+
+-   **Evidencia:** Creación del script de automatización actualizar-entorno.sh y la configuración de orquestación con docker-compose.yml.
+-   **Justificación técnica:** El script actualizar-entorno.sh automatiza la verificación y sincronización de credenciales entre los archivos .env raíz y backend/.env.desarrollo, gestiona la limpieza de volúmenes de PostgreSQL en conflicto y levanta la infraestructura distribuida compuesta por 5 contenedores (sgmb\_frontend, sgmb\_backend, sgmb\_postgres, sgmb\_mongo y sgmb\_redis). Además, el proceso de negocio incluye una capa de auditoría no relacional automatizada en MongoDB que registra asíncronamente eventos críticos (PAGO\_REGISTRADO, CIERRE\_CAJA, CAJA\_REABIERTA) garantizando la trazabilidad de operaciones sin bloquear el flujo principal.
+
+## **2 - Análisis y lecciones aprendidas :** 
+
+**Problema (Síntoma):** El equipo se retrasó una semana en la entrega del módulo de reservas y el dashboard de mesas del sistema SGMB.
+
+1.  **¿Por qué nos retrasamos en la entrega del módulo?** Porque la integración final entre el frontend (Angular) y el backend (Django REST) tomó mucho más tiempo del estimado.
+2.  **¿Por qué la integración tomó más tiempo del estimado?** Porque al conectar los servicios empezamos a recibir constantes bloqueos de CORS y fallos de autenticación con los tokens Simple JWT.
+3.  **¿Por qué tuvimos esos problemas de configuración de red y autenticación?** Porque durante el desarrollo del sprint, cada programador estuvo levantando el backend y el frontend localmente con configuraciones distintas, en lugar de usar un entorno unificado.
+4.  **¿Por qué no usamos un entorno unificado desde el día uno del sprint?** Porque el archivo docker-compose que debía orquestar PostgreSQL, Redis, Django y Angular no estaba terminado ni estabilizado.
+5.  **¿Por qué no estaba terminado el entorno de Docker?** Porque subestimamos la complejidad de la contenerización múltiple en la reunión de estimación y no asignamos esa tarea de infraestructura como bloqueante antes de empezar a programar las vistas.
+
+**Causa Raíz:** Falla en la planificación ágil (subestimación) al no considerar la estabilización de la infraestructura (Docker) como un prerrequisito bloqueante para el desarrollo de funcionalidades integradas. Tratar el síntoma sería simplemente arreglar el CORS; tratar la causa raíz, según la teoría, implica cambiar el proceso.
+  
+<img width="524" height="247" alt="image" src="https://github.com/user-attachments/assets/3609b3c7-9be9-457f-98a9-249fa4293552" />
+
+**2.1 Lecciones Aprendidas: Integración de Entornos SGMB**
+
+**Contexto**
+
+Este incidente ocurrió durante el Sprint 3 (septiembre de 2026) del desarrollo del Sistema de Gestión de Mesas Para Bares (SGMB) por parte del equipo OpenCode. El equipo se encontraba en la fase de conectar el frontend desarrollado en Angular (v20) con la API REST construida en Django.
+
+**Problema**
+
+Se produjo un retraso de una semana respecto al cronograma planificado para la entrega funcional del módulo de reservas y el dashboard de mesas. Al intentar probar las funcionalidades de forma conjunta, surgieron múltiples errores de integración, constantes bloqueos por políticas de CORS (Cross-Origin Resource Sharing) y fallos en el manejo y persistencia de la autenticación con tokens Simple JWT.
+
+**Causa**
+
+Basado en el análisis de causa raíz y el Diagrama de Ishikawa realizado previamente por Aldo, se identificó que la causa profunda no fue un problema de código, sino una falla en la planificación y gestión del entorno de desarrollo. Se subestimó el esfuerzo y la complejidad de la contenerización múltiple. El equipo no estableció la configuración definitiva del entorno unificado (el archivo docker-compose orquestando PostgreSQL, Redis, Django y Angular) como una tarea bloqueante y prioritaria. Como consecuencia, el desarrollo avanzó sobre entornos locales fragmentados, ocultando los problemas de red interna que detonaron al intentar la integración final.
+
+**Solución aplicada**
+
+Se suspendió temporalmente el desarrollo de nuevas vistas para enfocar el esfuerzo colectivo en la infraestructura. Se estabilizó el entorno de Docker, asegurando que todos los servicios se comunicaran correctamente dentro de la misma red virtual. Se corrigieron los orígenes permitidos en la configuración de Django para habilitar el consumo desde Angular y se automatizó la carga de datos de prueba (seeding) en la base de datos al levantar los contenedores, garantizando que todos los miembros del equipo OpenCode trabajaran exactamente bajo las mismas condiciones.
+  
+**Recomendaciones para el futuro**
+
+Para que esta experiencia se transforme en conocimiento reutilizable, se establecen las siguientes pautas:
+
+   - **Definition of Ready (DoR):** Ninguna historia de usuario de integración entre cliente y servidor puede iniciar su desarrollo si el entorno unificado mediante Docker no está estabilizado y disponible para todos los programadores.
+
+   - **Estimación de Infraestructura:** Las tareas de configuración de red, seguridad (CORS) y despliegue local deben ser ingresadas al backlog, recibir estimaciones formales (por ejemplo, mediante Planning Poker) y no ser tratadas como tareas implícitas o secundarias.
+
+   - **Medición del Esfuerzo (PSP):** Se recomienda a los desarrolladores registrar el tiempo real dedicado a la configuración de entornos frente al tiempo estimado inicialmente, generando estadísticas personales que mejoren la precisión de las estimaciones en proyectos futuros.
+
+   - **Base de Conocimiento:** Mantener un registro documentado de las configuraciones específicas necesarias para conectar Angular y Django en este entorno, para evitar repetir el ciclo de investigación y prueba y error.
+
+
+## **3 - Declaración obligatoria sobre el uso de IA:**
+
+Utilizamos Gemini como apoyo para estructurar y redactar las lecciones aprendidas del equipo OpenCode. Tomamos como base la propuesta de redacción sobre la estandarización del entorno con Docker, y ajustamos el tono y los detalles técnicos con criterio propio para reflejar fielmente la resolución del conflicto de integración entre Angular y Django.
 

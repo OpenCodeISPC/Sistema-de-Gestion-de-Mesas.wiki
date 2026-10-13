@@ -1,5 +1,6 @@
  ## [Link a Mockups de Figma](https://www.figma.com/design/DT6vLvqKOqrqhiutLIfKb6/Wireframe---SGMB?node-id=0-1&t=b5mi4XejQmR1nkdL-1)
- ## [Link User Persona](https://www.figma.com/design/4CvpeY5l3p65z7u7kOK9WX/User-Persona---SGMB?t=EXtNMuevhuaAXSHB-0)
+ ## [Link User Persona- SGMB](https://www.figma.com/design/4CvpeY5l3p65z7u7kOK9WX/User-Persona---SGMB?t=EXtNMuevhuaAXSHB-0)
+## [Link Customer Journey Map - SGMB](https://www.figma.com/design/oCoDpNFj8hRFmbqpRDU3lC/Customer-Journey-Map---SGMB?node-id=0-1&p=f&t=EXtNMuevhuaAXSHB-0)
 
 ## 1- Estructura del Frontend (Sprint 1)
 

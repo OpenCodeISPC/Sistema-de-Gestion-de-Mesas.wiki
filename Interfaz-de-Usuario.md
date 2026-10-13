@@ -1,4 +1,6 @@
- ## [Link al Figma](https://www.figma.com/design/DT6vLvqKOqrqhiutLIfKb6/Wireframe---SGMB?node-id=0-1&t=b5mi4XejQmR1nkdL-1)
+ ## [Link a Mockups de Figma](https://www.figma.com/design/DT6vLvqKOqrqhiutLIfKb6/Wireframe---SGMB?node-id=0-1&t=b5mi4XejQmR1nkdL-1)
+ ## [Link User Persona](https://www.figma.com/design/4CvpeY5l3p65z7u7kOK9WX/User-Persona---SGMB?t=EXtNMuevhuaAXSHB-0)
+
 ## 1- Estructura del Frontend (Sprint 1)
 
 Wireframes de las principales pantallas del sistema, contemplando los breakpoints de Mobile, Tablet y Desktop.
@@ -218,3 +220,65 @@ Bootstrap Icons (`bi bi-*`) en todos los módulos: `bi-grid-3x3-gap` (mesas), `b
 - **Estados:** Disponible / No disponible.
 
 <img width="1159" height="543" alt="image" src="https://github.com/user-attachments/assets/82aca459-2b00-4356-9184-0d3149baed49" />
+
+## User Persona
+
+<img width="679" height="573" alt="image" src="https://github.com/user-attachments/assets/11d8e9f3-0fa7-4745-b3f0-c95110db8ef6" />
+# **Investigación UX: Perfiles de Usuarios (User Personas)**
+
+Para garantizar que la interfaz de la aplicación sea intuitiva, eficiente y responda a las necesidades reales de quienes operarán el sistema, se definieron dos **User Personas** clave: el personal de salón (Mozo) y el gestor del establecimiento (Administrador).
+
+## **User Persona 1: El Perfil Operativo (Mozo)**
+
+*"En las horas pico no tengo tiempo para perder adivinando botones. Necesito una pantalla que sea rápida, limpia y que me permita cargar un pedido sin moverme de la mesa."*
+
+-   **Nombre y Edad:** Lucas Martínez (27 años).
+-   **Ocupación:** Mozo en gastronomía con 3 años de experiencia.
+
+### **Objetivos (Goals)**
+
+-    Registrar y enviar los pedidos a la barra de manera rápida y sin errores de tipeo.
+-   Visualizar con un simple vistazo en el mapa de mesas cuáles están libres, ocupadas o piden la cuenta.
+-   Modificar un pedido activo (agregar bebidas o postres) de forma fluida antes de su preparación.
+
+### **Frustraciones (Pain Points)**
+
+-   Sistemas lentos, con múltiples pantallas de carga o formularios complejos frente al cliente.
+-   Falta de sincronización que genera errores de comunicación entre el salón y la barra.
+-   Interfaces poco amigables para usar desde el celular o tablet en constante movimiento y con ruido ambiente.
+
+**CONTEXTO DE USO:** 
+
+ Trabaja bajo presión, de pie y con movilidad constante por el salón los fines de semana y horarios nocturnos. Se conecta principalmente desde un dispositivo móvil mientras atiende mesas en paralelo. A veces hay distracciones de clientes y bullicio.
+
+**PERFIL DIGITAL**: 
+
+Usa WhatsApp e Instagram a diario. Está acostumbrado a aplicaciones de delivery (como PedidosYa) con interacciones táctiles de velocidad inmediata y sin fricciones.
+
+  
+## **User Persona 2: El Perfil de Gestión (Administrador)**
+
+*"Necesito controlar el negocio en tiempo real, saber qué se vende más, gestionar al personal y evitar descuadres de caja al cerrar el turno, entre otras cosas."*
+
+-   **Nombre y Edad:** Mariana Ruarte (41 años).
+-   **Ocupación:** Co-propietaria y administradora del bar.
+
+### **Objetivos (Goals)**
+
+-    Monitorear el estado de las mesas, la facturación diaria y los flujos de pedidos desde un panel centralizado.
+-    Actualizar de forma dinámica la carta de productos (precios, disponibilidad, categorías) de manera instantánea.
+-   Asignar permisos seguros al personal para evitar errores operativos o modificaciones indebidas.
+
+### **Frustraciones (Pain Points)**
+
+-   Desactualización de precios en la carta que genera pérdidas económicas directas.
+-   Falta de trazabilidad sobre qué usuario registró o cobró un pedido determinado.
+-    Dificultad para obtener reportes de ventas claros y rápidos al finalizar la jornada laboral.
+
+**Contexto de uso:**
+
+ Se conecta desde su computadora en la administración del local o revisa métricas rápidas desde el celular cuando está fuera del establecimiento. Valora la seguridad, el orden de los datos y los tableros claros.
+
+**Perfil digital:** 
+
+ Usa herramientas de gestión, planillas de cálculo, WhatsApp Business y plataformas web corporativas a diario. Prefiere interfaces de escritorio estructuradas pero intuitivas.

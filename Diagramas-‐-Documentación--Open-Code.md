@@ -16,8 +16,8 @@ Este es el flujo pensado para el proyecto desde que el mozo visualiza o abre una
 [Link: **Product Backlog: Historia de usuario y criterios de aceptación**](https://docs.google.com/spreadsheets/d/1Z3ZZQBKieQn3NOUaCt6vKerRJ7j4_3Tb/edit?usp=sharing&ouid=117130820869309836607&rtpof=true&sd=true)
 
 ## 4- Diagrama Modelo Relacional BD
-<img width="1240" height="1754" alt="modelo-logico-relacional_page-0001" src="https://github.com/user-attachments/assets/534e03bb-5c0b-4dfa-9571-92c3d3138878" />
-<img width="1240" height="1754" alt="modelo-logico-relacional_page-0002" src="https://github.com/user-attachments/assets/2cf45737-19bb-41ec-89ed-86d30cbe296b" />
+
+<img width="741" height="1913" alt="modelo-logico-relacional" src="https://github.com/user-attachments/assets/b7a246a3-78af-46f0-ac43-ba7444ddae38" />
 
 ## 5- Diagrama MongoDB
 <img width="1240" height="1754" alt="Diagrama mongoDB drawio_page-0001" src="https://github.com/user-attachments/assets/cc08f1b8-3842-4aa0-9f00-fe0ded320062" />

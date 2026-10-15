@@ -116,7 +116,7 @@ Este documento detalla los resultados de la evaluación de accesibilidad (Nivel 
 
 **Especialista a cargo:** Nicolás Minoldo
 
-*** 1. Auditoría Automática (Lighthouse y axe-core)
+*** 1. Auditoría Automática (Lighthouse y axe-core)**
 
 **Pantalla de Login (`/`):**
 - **Resultado:** Score 95/100. Se superó ampliamente la meta establecida (>90).
@@ -124,7 +124,7 @@ Este documento detalla los resultados de la evaluación de accesibilidad (Nivel 
 **Pantalla de Mesas (`/mesas`):**
 - **Resultado:** Score 95/100. El único hallazgo automático reportado fue una advertencia por contraste insuficiente de colores en ciertos elementos del texto contra el fondo.
 
-*** 2. Revisión Manual (Checklist WCAG 2.2)
+*** 2. Revisión Manual (Checklist WCAG 2.2)**
 
 **Navegación por teclado:**
 - **Hallazgo:** Se detectaron bloqueos críticos. El foco de la tecla `Tab` permite recorrer el Navbar, pero no ingresa al listado principal de mesas.
@@ -132,7 +132,7 @@ Este documento detalla los resultados de la evaluación de accesibilidad (Nivel 
 **Semántica y Lectores de Pantalla:**
 - **Hallazgo:** Se identificaron botones de acción gráfica (íconos de lápiz) carentes de etiquetas ARIA, lo que impide su interpretación por tecnologías como NVDA.
 
-*** 3. Bugs Reportados
+*** 3. Bugs Reportados**
 
 **Tickets cargados en el tablero para resolución:**
 - **[BUG#10] Foco de teclado inoperable para seleccionar mesas** (Falla WCAG 2.1.1)
@@ -142,38 +142,11 @@ Este documento detalla los resultados de la evaluación de accesibilidad (Nivel 
 **Print de pantalla mesas**
 
 <img width="728" height="733" alt="Captura de pantalla 2026-10-10 204750" src="https://github.com/user-attachments/assets/802a998c-abf4-49ff-befd-624ef8237618" />
-
 </br>
 
 **Print de pantalla login**
 
 <img width="724" height="728" alt="Captura de pantalla 2026-10-10 204550" src="https://github.com/user-attachments/assets/d826d4be-c931-4bc7-8dfb-b80777841e1a" />
 
-*** 4. Bugs Reportados en el Módulo de Comandas / Pedidos
-
-**Tickets cargados en GitHub para seguimiento y resolución:**
-
-- **[BUG#013] Mensaje de error ambiguo al confirmar comanda con falla de asignación de mesa** (TC-L-08)
-  - **Severidad:** Crítica / Alta.
-  - **Estado:** CERRADO - RESUELTO (PASS).
-  - **Resultado:** Inicialmente, el sistema mostraba el mensaje genérico "Error al crear pedido". Tras la corrección en `PedidoWriteSerializer`, el backend devuelve una respuesta explícita con la causa del rechazo.
-
-- **[BUG#014] La API permite persistir detalles de comanda con cantidad negativa o cero** (TC-L-11)
-  - **Severidad:** Alta.
-  - **Estado:** CERRADO - RESUELTO (PASS).
-  - **Resultado:** Inicialmente, la API aceptaba cantidades negativas o iguales a cero. Tras incorporar la validación `validate_cantidad` en `DetallePedidoWriteSerializer`, las solicitudes inválidas son rechazadas con HTTP 400 Bad Request.
-
-- **[BUG#015] Comandero digital permite seleccionar e ingresar productos sin stock suficiente** (TC-L-13)
-  - **Severidad:** Alta.
-  - **Estado:** CERRADO.
-  - **Resultado:** Inicialmente, el sistema permitía agregar productos sin stock disponible. Tras la corrección, el frontend bloquea la selección y el backend rechaza las solicitudes inválidas con HTTP 400. Re-test: PASS, verificado el 12/10/2026.
-
-- **[BUG#016] Pérdida de notificación WebSocket en comandero al pasar comanda a LISTO desde cocina** (TC-L-05)
-  - **Severidad:** Alta.
-  - **Estado:** CERRADO.
-  - **Resultado:** Inicialmente, la notificación no llegaba al cliente del mozo porque el mensaje emitido omitía el atributo `mesa_id`. Tras corregir `send_comanda_update` en `ComandaConsumer`, se verificó la recepción de la notificación y la activación de la alerta visual y sonora. Re-test: PASS, verificado el 10/10/2026.
-
-**Herramientas de testing utilizadas:** Postman v11 para pruebas de API REST. Newman para la ejecución automatizada de colecciones, sujeto a las evidencias de ejecución correspondientes.
-
-</details>
+</details>\
 

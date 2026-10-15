@@ -1,5 +1,4 @@
 # Wiki de Testing - Sistema de Gestión de Mesas para Bares (SGMB) - Open Code
-
 ---
 ##  1. Documentación del Plan de Pruebas y Artefactos
 
@@ -10,7 +9,6 @@
   *  Plantilla Test Case: [Test](https://docs.google.com/spreadsheets/d/1ogXqJi79LysJbdkv557PKZ3F4Nd97Gxm/edit?gid=1952750266#gid=1952750266)
 
   *  Plantilla de Reportes de Bugs: [Reportes](https://docs.google.com/document/d/1cdZwnZwh8ZBCiY8yxbNXpQHoaRFHH9VI/edit)
-
 ---
 ##  2. Estrategia de Automatización y Pirámide de Pruebas
 La estrategia del Sprint 4 respeta estrictamente la forma de la pirámide de testing para garantizar una suite robusta, rápida y mantenible:

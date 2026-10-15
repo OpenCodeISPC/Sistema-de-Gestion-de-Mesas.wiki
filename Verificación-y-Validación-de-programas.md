@@ -1,14 +1,60 @@
-A continuacion se podran encontrar los siguientes documentos de VyV del grupo Open Code: 
+# Wiki de Testing - Sistema de Gestión de Mesas para Bares (SGMB) - Open Code
 
-## 1 - Plan de Pruebas: [Plan](https://docs.google.com/document/d/1JUtgVj_ohKm7VBDROwaLa3D21s8Y5I2QSbmfAcZgP8Y/edit?tab=t.0)
+---
+##  1. Documentación del Plan de Pruebas y Artefactos
 
-## 2- Plantilla de Plan de Pruebas: [Plantilla](https://docs.google.com/document/d/1tBYYgWhB_-sMCHVJ_v5IUFg3qJlyPA2J/edit)
+  * Plan de Pruebas: [Plan](https://docs.google.com/document/d/1JUtgVj_ohKm7VBDROwaLa3D21s8Y5I2QSbmfAcZgP8Y/edit?tab=t.0)
 
-## 3- Plantilla Test Case: [Test](https://docs.google.com/spreadsheets/d/1ogXqJi79LysJbdkv557PKZ3F4Nd97Gxm/edit?gid=1952750266#gid=1952750266)
+  *  Plantilla de Plan de Pruebas: [Plantilla](https://docs.google.com/document/d/1tBYYgWhB_-sMCHVJ_v5IUFg3qJlyPA2J/edit)
 
-## 4- Plantilla de Reportes de Bugs: [Reportes](https://docs.google.com/document/d/1cdZwnZwh8ZBCiY8yxbNXpQHoaRFHH9VI/edit)
+  *  Plantilla Test Case: [Test](https://docs.google.com/spreadsheets/d/1ogXqJi79LysJbdkv557PKZ3F4Nd97Gxm/edit?gid=1952750266#gid=1952750266)
 
-## 5- Suite de tests del backend (DRF PostgreSQL)
+  *  Plantilla de Reportes de Bugs: [Reportes](https://docs.google.com/document/d/1cdZwnZwh8ZBCiY8yxbNXpQHoaRFHH9VI/edit)
+
+---
+##  2. Estrategia de Automatización y Pirámide de Pruebas
+La estrategia del Sprint 4 respeta estrictamente la forma de la pirámide de testing para garantizar una suite robusta, rápida y mantenible:
+
+1. **Base (Unitaria / Integración Backend):** 
+   * *Herramienta:* Django `APITestCase` contra PostgreSQL + `coverage.py`.
+   * *Alcance:* Más de 12 pruebas automatizadas cubriendo todos los recursos expuestos (CRUDs, serializadores, validación de stock negativo y control de permisos por roles como `IsAdminUser`).
+2. **Centro (API - Caja Negra):** 
+   * *Herramienta:* Postman (Colección v2.1) + Newman CLI.
+   * *Alcance:* Pruebas de contrato HTTP, propagación de variables de entorno (`{{baseUrl}}`) y validación de casos negativos (400, 401).
+3. **Cima (UI / E2E):** 
+   * *Herramienta:* Playwright con el patrón arquitectónico Page Object Model (POM) sobre la SPA en Angular.
+   * *Alcance:* 3 flujos críticos automatizados:
+     * *(1) Autenticación:* Login exitoso y login inválido parametrizado (4 combinaciones).
+     * *(2) CRUD del Módulo Principal:* Gestión y alta de productos en grilla.
+     * *(3) Flujo de Negocio Propio:* Gestión integral de mesas y toma de pedidos con selectores resilientes `data-testid`.
+4. **Capas Transversales y de Calidad (Accesibilidad - WCAG 2.2 Nivel AA):** 
+   * *Herramienta:* axe-core integrado en Playwright, Google Lighthouse y revisión manual por checklist.
+   * *Alcance:*
+     * * Auditoría integral de todas las pantallas principales del sistema para asegurar 0 violaciones de impacto crítico o severo
+     * * Cumplimiento de contraste.
+     * * Navegación completa por teclado (sin trampas de foco)
+     * * Semántica correcta con atributos ARIA y get_by_role.
+---
+
+##  3. Instrucciones de Ejecución Local
+Para asegurar la reproducibilidad, cualquier integrante del equipo o evaluador puede ejecutar las suites localmente utilizando los siguientes comandos:
+
+###  Backend (Django + PostgreSQL)
+
+###  Frontend (Angular + Typescript) 
+
+###  API (Postman / Newman)
+
+### E2E Frontend (Playwright)
+---
+## 4. Matriz de Trazabilidad de Requisitos (RTM)
+A continuacion se muestra la matriz de trazabilidad del grupo Open Code:
+
+---
+
+## 5. Resultados y Evidencias de Ejecución
+
+### A - Suite de tests del backend (DRF PostgreSQL)
 
 <details>
 <summary><b>Haz clic aquí para ver el reporte de pruebas detallado</b></summary>
@@ -49,7 +95,11 @@ Este documento detalla cómo la suite de pruebas implementada para el módulo Pr
 * 🔗 <b><a href="https://drive.google.com/file/d/1V7zc3LGhXTWxPUmUVcepxaTq-gW-Chu8/view?usp=sharing" target="_blank">Haz click aquí para ver/descargar el reporte HTML completo</a></b>
 </details>
 
+### B - Colecciones de Postman y Newman
 
+### C - Suite de tests del Frontend (Playwright)
+
+---
 ## 6- Informe de Accesibilidad: resultados de axe-core y Lighthouse
 
 <details>

@@ -10,7 +10,7 @@
 
   *  Plantilla de Reportes de Bugs: [Reportes](https://docs.google.com/document/d/1cdZwnZwh8ZBCiY8yxbNXpQHoaRFHH9VI/edit)
 
-  *  Plantilla de Reportes de Bugs e Issue: [Reportes](https://docs.google.com/document/d/1kZkEvQUSMI-KQX69Osps1LQDaWSANqQgRfSnr9ufVJg/edit?tab=t.0]
+  *  Plantilla de Reportes de Bugs e Issue: [Reportes](https://docs.google.com/document/d/1kZkEvQUSMI-KQX69Osps1LQDaWSANqQgRfSnr9ufVJg/edit?tab=t.0)
 
 ---
 ##  2. Estrategia de Automatización y Pirámide de Pruebas

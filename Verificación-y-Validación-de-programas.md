@@ -100,7 +100,80 @@ Este documento detalla cómo la suite de pruebas implementada para el módulo Pr
 
 ### B - Colecciones de Postman y Newman
 
+<details>
+<summary><b>Haz clic aquí para ver el reporte de pruebas detallado</b></summary>
+
+<br>
+
+**Reporte de Pruebas de Integración y API con Postman / Newman (Sprint 4)**
+
+Este documento detalla la suite de pruebas automatizadas sobre la API REST expuesta por Django REST Framework, ejecutadas mediante Postman y automatizadas en consola a través de Newman.
+
+*** Cumplimiento de Requerimientos (AUT-API)
+
+**AUT-API-01: Estructura de la Colección y Entornos (Environment Variables)**
+
+- **Implementación:** Se organizó la colección por módulos (`/auth/`, `/mesas/`, `/pedidos/`, `/comandas/`, `/caja/` y `/auditoria/`). Se parametrizaron las variables de entorno (`baseUrl`, `accessToken`, `refreshToken`, `idMesa`, `idPedido`) para permitir ejecuciones limpias en cualquier entorno local o Docker.
+
+**AUT-API-02: Automatización de Autenticación JWT y Captura de Tokens**
+
+- **Implementación:** Se implementaron scripts en la pestaña *Tests* del request `POST /api/auth/login/` para extraer automáticamente el token `access` y asignarlo dinámicamente a las cabeceras de autorización (`Authorization: Bearer {{accessToken}}`).
+
+</details>
+
 ### C - Suite de tests del Frontend (Playwright)
+
+<details>
+<summary><b>Haz clic aquí para ver el reporte de pruebas detallado</b></summary>
+
+<br>
+
+**Reporte de Pruebas End-to-End (E2E) Frontend con Playwright (Sprint 4)**
+
+Este documento detalla la suite de pruebas funcionales automatizadas sobre la interfaz web desarrollada en Angular 20, simulando flujos reales de navegación para los distintos roles de usuario (`MOZO`, `COCINA`, `CAJERO` y `ADMIN`).
+
+*** Cumplimiento de Requerimientos (AUT-FE)
+
+**AUT-FE-01: Framework de Pruebas E2E y Arquitectura**
+
+- **Implementación:** Implementación con Playwright sobre navegadores Chromium, Firefox y WebKit. Se utilizó el patrón Page Object Model (POM) para aislar los selectores de la interfaz (`.sgmb-table-card`, `.sgmb-order-panel`, `.sgmb-auth__submit`) y mantener el código modular y fácil de mantener.
+
+**AUT-FE-02: Cobertura de Flujos Completos de Usuario (User Journeys)**
+
+- **Implementación:** Automatización paso a paso de los recorridos de usuario más críticos:
+
+  - **Flujo 1 (Autenticación):** Login con credenciales válidas, validación de mensajes de error en credenciales inválidas y navegación guiada del recupero de contraseña OTP.
+  - **Flujo 2 (Salón y Toma de Pedidos):** Apertura de mesa en mapa interactivo, selección de productos de barra/cocina, control de stock no disponible y confirmación de la comanda.
+  - **Flujo 3 (Tablero Kanban Cocina/Barra):** Recepción de comanda en pantalla, avance de estado mediante botones de acción y notificación automática.
+  - **Flujo 4 (Caja y Facturación):** Selección de mesa lista, cálculo opcional de propina (10%), selección de método de pago, confirmación de cobro con liberación automática de mesa y descarga del comprobante PDF.
+
+**AUT-FE-03: Verificación de Sincronización en Tiempo Real (WebSockets)**
+
+- **Implementación:** Se abrieron dos instancias independientes del navegador simultáneamente para verificar que los cambios realizados por el perfil `COCINA` (marcar pedido como `LISTO`) desencadenan la notificación visual titilante en el mapa de mesas del perfil `MOZO` en tiempo real, sin recargar la página.
+
+**AUT-FE-04: Diseño Adaptativo y Control Responsive**
+
+- **Implementación:** Ejecución de la suite sobre distintos viewports parametrizados:
+
+  - Escritorio (1920x1080).
+  - Tablet / iPad (768x1024).
+  - Dispositivo móvil (375x667).
+
+- **Assert:** Verificación del colapso del menú de navegación, ajuste del mapa de mesas y legibilidad del panel de cobros en dispositivos móviles.
+
+**AUT-FE-05: Validación de Guards y Rutas Protegidas**
+
+- **Implementación:** Comprobación de que usuarios no autenticados son redirigidos automáticamente a `/login` al intentar ingresar directamente a `/mesas`, `/comandas`, `/caja` o `/producto`.
+
+**AUT-FE-06: Generación de Evidencia y Reporte de Playwright**
+
+- **Implementación:** La ejecución genera artefactos de prueba automáticos, incluyendo capturas de pantalla de fallos (screenshots), grabación de video de los flujos y trazabilidad detallada mediante Playwright Trace Viewer (`npx playwright show-trace`).
+
+**Print de pantalla**
+
+- 🔗 [**Haz clic aquí para ver/descargar el reporte HTML de Playwright completo**](https://drive.google.com/file/d/1EjemploPlaywrightReportFrontend/view?usp=sharing)
+
+</details>
 
 ---
 ## 6- Informe de Accesibilidad: resultados de axe-core y Lighthouse

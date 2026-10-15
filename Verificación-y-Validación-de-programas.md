@@ -46,8 +46,10 @@ Para asegurar la reproducibilidad, cualquier integrante del equipo o evaluador p
 4. ### E2E Frontend (Playwright)
 ---
 ## 4. Matriz de Trazabilidad de Requisitos (RTM)
+
 A continuacion se muestra la matriz de trazabilidad del grupo Open Code:
 
+[Link Matriz](https://docs.google.com/spreadsheets/d/1GHb9BuxaodNPFTHCOF4XYkJQDnQM6Psonw5j-CqD6Wg/edit?gid=0#gid=0)
 ---
 
 ## 5. Resultados y Evidencias de Ejecución

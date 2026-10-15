@@ -169,9 +169,34 @@ Este documento detalla la suite de pruebas funcionales automatizadas sobre la in
 
 - **Implementación:** La ejecución genera artefactos de prueba automáticos, incluyendo capturas de pantalla de fallos (screenshots), grabación de video de los flujos y trazabilidad detallada mediante Playwright Trace Viewer (`npx playwright show-trace`).
 
-**Print de pantalla**
+**Resumen de ejecución de las pruebas**
 
-- 🔗 [**Haz clic aquí para ver/descargar el reporte HTML de Playwright completo**](https://drive.google.com/file/d/1EjemploPlaywrightReportFrontend/view?usp=sharing)
+Se contemplan las siguientes suites de pruebas funcionales automatizadas:
+
+| Archivo de pruebas | Funcionalidades evaluadas |
+|---|---|
+| `auth.spec.ts` | Inicio de sesión, credenciales inválidas y recuperación de contraseña OTP. |
+| `mesas.spec.ts` | Visualización del mapa, apertura de mesas y sincronización WebSocket. |
+| `comandas.spec.ts` | Recepción de comandas y cambios de estado en Cocina y Barra. |
+| `caja.spec.ts` | Selección de mesa, cálculo de propina, cobro y comprobante PDF. |
+
+**Generación y visualización del reporte HTML**
+
+Para ejecutar las pruebas y generar el reporte HTML, utilizar:
+
+```bash
+npx playwright test --reporter=html
+```
+
+Para abrir el reporte generado en el navegador:
+
+```bash
+npx playwright show-report
+```
+
+El reporte permite consultar los resultados individuales de las pruebas y, según la configuración, acceder a capturas de pantalla, videos y trazas de los casos ejecutados.
+
+
 
 </details>
 

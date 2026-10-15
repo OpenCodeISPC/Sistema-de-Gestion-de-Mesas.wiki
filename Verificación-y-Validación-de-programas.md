@@ -37,13 +37,13 @@ La estrategia del Sprint 4 respeta estrictamente la forma de la pirámide de tes
 ##  3. Instrucciones de Ejecución Local
 Para asegurar la reproducibilidad, cualquier integrante del equipo o evaluador puede ejecutar las suites localmente utilizando los siguientes comandos:
 
-###  Backend (Django + PostgreSQL)
+1.  ###  Backend (Django + PostgreSQL)
 
-###  Frontend (Angular + Typescript) 
+2.  ###  Frontend (Angular + Typescript) 
 
-###  API (Postman / Newman)
+3. ###  API (Postman / Newman)
 
-### E2E Frontend (Playwright)
+4. ### E2E Frontend (Playwright)
 ---
 ## 4. Matriz de Trazabilidad de Requisitos (RTM)
 A continuacion se muestra la matriz de trazabilidad del grupo Open Code:

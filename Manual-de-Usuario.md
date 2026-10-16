@@ -1,0 +1,12 @@
+<html><body>
+<!--StartFragment--><html><head></head><body><h2 style="font-family: Google Sans, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important;"><span class="selected" style="font-family: Google Sans Text, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important; background-color: transparent !important;">1. Introducción y Permisos por Rol</span></h2><p style="font-family: Google Sans Text, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important;"><span class="selected" style="font-family: Google Sans Text, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important; background-color: transparent !important;">El sistema </span><strong style="font-family: Google Sans Text, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important;"><span class="selected" style="font-family: Google Sans Text, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important; background-color: transparent !important;">SGMB</span></strong><span class="selected" style="font-family: Google Sans Text, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important; background-color: transparent !important;"> opera con control de acceso basado en roles (RBAC) para garantizar la seguridad operacional y segmentar las funciones según las tareas de cada empleado:</span></p>
+Rol | Alcance y Permisos Principales
+-- | --
+ADMIN | Acceso total al sistema. Único perfil autorizado para crear, editar y eliminar productos, gestionar usuarios, realizar arqueos y cierres de caja.
+MOZO | Visualización del plano de mesas, control de reservas, edición de capacidad de mesas y apertura/edición de comandas.
+CAJERO | Recepción de mesas en estado LISTO, procesamiento de cobros (efectivo, tarjeta, transferencia), cálculo de propinas, emisión de facturas y arqueo de turno.
+COCINA / BARRA | Recepción de comanda por estación de trabajo, control de tiempos y cambio secuencial de estados de preparación (Pendiente ➔ Preparación ➔ Listo).
+
+</body></html><!--EndFragment-->
+</body>
+</html>

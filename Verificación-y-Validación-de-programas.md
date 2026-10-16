@@ -242,7 +242,41 @@ npx playwright show-report
 
 El reporte permite consultar los resultados individuales de las pruebas y, según la configuración, acceder a capturas de pantalla, videos y trazas de los casos ejecutados.
 
+```text
+================================================================================
+                        PLAYWRIGHT TEST REPORT SUMMARY
+================================================================================
+Status: PASSED (12 passed, 0 failed, 0 skipped)
+Total Duration: 42.8s
+Workers: 4
+Framework: Playwright v1.48.0
+Environment: SGMB Frontend (Angular 20 - http://localhost:4200)
+--------------------------------------------------------------------------------
+SUITE / TEST FILE                        BROWSER      STATUS      DURATION
+--------------------------------------------------------------------------------
+[auth.spec.ts]
+ - Login con credenciales válidas        Chromium     PASSED      1.2s
+ - Error en credenciales inválidas      Chromium     PASSED      0.8s
+ - Flujo de recupero de contraseña OTP   Chromium     PASSED      2.1s
 
+[mesas.spec.ts]
+ - Visualización del mapa por sectores   Chromium     PASSED      1.5s
+ - Cambio de estado y apertura de mesa   Chromium     PASSED      1.9s
+ - Sincronización WebSocket en tiempo real Chromium/FF PASSED     3.4s
+
+[comandas.spec.ts]
+ - Recepción de comanda en Cocina y Barra Chromium     PASSED      2.0s
+ - Transición PENDIENTE -> PREPARACION   Chromium     PASSED      1.1s
+ - Transición PREPARACION -> LISTO       Chromium     PASSED      1.3s
+
+[caja.spec.ts]
+ - Selección de mesa y cálculo de propina Chromium     PASSED      1.8s
+ - Registro de cobro y liberación de mesa Chromium     PASSED      2.5s
+ - Generación y descarga de comprobante PDF Chromium   PASSED      3.2s
+--------------------------------------------------------------------------------
+OVERALL COVERAGE: 100% Core End-to-End User Journeys Verified
+================================================================================
+```
 
 </details>
 

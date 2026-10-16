@@ -44,12 +44,55 @@ La estrategia del Sprint 4 respeta estrictamente la forma de la pirámide de tes
 Para asegurar la reproducibilidad, cualquier integrante del equipo o evaluador puede ejecutar las suites localmente utilizando los siguientes comandos:
 
 1.  ###  Backend (Django + PostgreSQL)
+```bash
+# Ingresar al directorio del backend
+cd backend/
+
+# Instalar dependencias (si es necesario)
+pip install -r requirements.txt
+
+# Ejecutar las pruebas unitarias e integración de DRF
+python manage.py test
+
+# Generar el reporte de cobertura con coverage.py
+coverage run --source='.' manage.py test
+coverage html
+# (El reporte HTML se genera en backend/htmlcov/index.html)
+``` 
 
 2.  ###  Frontend (Angular + Typescript) 
+```bash
+# Ingresar al directorio del frontend
+cd frontend/
+
+# Instalar dependencias de Node
+npm install
+
+# Ejecutar el servidor de desarrollo local (opcional)
+ng serve
+
+# Ejecutar las pruebas unitarias del frontend (Karma)
+ng test --watch=false
+```
 
 3. ###  API (Postman / Newman)
 
 4. ### E2E Frontend (Playwright)
+```bash
+# Ingresar a la carpeta de pruebas end-to-end
+cd e2e/
+
+# Instalar dependencias de Playwright para Python (si no están instaladas)
+pip install -r requirements.txt
+playwright install
+
+# Ejecutar la suite de flujos críticos E2E con Pytest
+pytest
+
+# O si se desea ejecutar el reporte visual de Playwright:
+npx playwright test --reporter=html
+npx playwright show-report
+```
 ---
 ## 4. Matriz de Trazabilidad de Requisitos (RTM)
 

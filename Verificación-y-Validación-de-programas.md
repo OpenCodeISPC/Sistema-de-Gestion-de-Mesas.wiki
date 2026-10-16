@@ -12,6 +12,9 @@
 
   *  Plantilla de Reportes de Bugs e Issue: [Reportes](https://docs.google.com/document/d/1kZkEvQUSMI-KQX69Osps1LQDaWSANqQgRfSnr9ufVJg/edit?tab=t.0)
 
+  *  Plantilla de ABP: [ABP-VyV](https://docs.google.com/document/d/1Tjg6DVT9eIGeYgIkndgNBVVaYk49gAzo/edit)
+
+
 ---
 ##  2. Estrategia de Automatización y Pirámide de Pruebas
 La estrategia del Sprint 4 respeta estrictamente la forma de la pirámide de testing para garantizar una suite robusta, rápida y mantenible:

@@ -10,8 +10,6 @@
 
   *  Plantilla de Reportes de Bugs: [Reportes](https://docs.google.com/document/d/1cdZwnZwh8ZBCiY8yxbNXpQHoaRFHH9VI/edit)
 
-  *  Plantilla de Reportes de Bugs e Issue: [Reportes](https://docs.google.com/document/d/1kZkEvQUSMI-KQX69Osps1LQDaWSANqQgRfSnr9ufVJg/edit?tab=t.0)
-
   *  Plantilla de ABP: [ABP-VyV](https://docs.google.com/document/d/1Tjg6DVT9eIGeYgIkndgNBVVaYk49gAzo/edit)
 
 

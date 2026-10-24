@@ -67,10 +67,10 @@ Esta estructura aprovecha las ventajas de MongoDB al reducir la necesidad de rea
 **Project Manager (Sprint 4):
 **Periodo: Septiembre - Octubre 2026
 
-## 1. Resumen del Sprint
+## 10.1. Resumen del Sprint
 El Sprint 4 se enfocó en la integración final, orquestación del entorno y aseguramiento de calidad (accesibilidad).
 
-## 2. Planificado vs. Logrado
+## 10.2. Planificado vs. Logrado
 
 **Planificado:**
 - Despliegue orquestado con Docker Compose (Postgres, Mongo, Redis, Backend, Frontend).
@@ -86,18 +86,18 @@ El Sprint 4 se enfocó en la integración final, orquestación del entorno y ase
 **Pendiente:**
 - Ninguno (Sprint cerrado exitosamente).
 
-## 3. Problemas Enfrentados y Soluciones
+## 10.3. Problemas Enfrentados y Soluciones
 - **Variables de Entorno:** El compose fallaba inicialmente porque git ignora el `.env.desarrollo`. Se solucionó utilizando un archivo `.env.example` y documentando el paso en el README.
 - **Accesibilidad:** Se detectaron problemas de contraste y foco. Se corrigieron en los commits del 14-15/10.
 
-## 4. Estado de Riesgos
+## 10.4. Estado de Riesgos
 
 | Riesgo | Impacto | Probabilidad | Estado / Mitigación |
 | :--- | :--- | :--- | :--- |
 | Incompatibilidad de puertos locales en Docker | Alto | Media | Mitigado. Se unificaron los mapeos en el compose. |
 | Retraso por baja participación de un integrante | Alto | Alta | Ocurrido. Se redistribuyó la carga de trabajo en la segunda semana. |
 
-## 5. Seguimiento del Gantt (Porcentaje de Avance)
+## 10.5. Seguimiento del Gantt (Porcentaje de Avance)
 - Orquestación Docker Compose: 100%
 - Automatización de Migraciones/Seeds: 100%
 - Auditoría Lighthouse y WAVE: 100%

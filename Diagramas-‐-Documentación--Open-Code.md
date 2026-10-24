@@ -9,8 +9,6 @@ Este es el flujo pensado para el proyecto desde que el mozo visualiza o abre una
 ## 2-  Diagrama de Gantt - SGMB
 <img width="1296" height="831" alt="diagrama-gantt" src="https://github.com/user-attachments/assets/37f38217-e528-42d0-bd94-e539a6b2e7c0" />
 
-
-
 ## 3- Product Backlog
 
 [Link: **Product Backlog: Historia de usuario y criterios de aceptación**](https://docs.google.com/spreadsheets/d/1Z3ZZQBKieQn3NOUaCt6vKerRJ7j4_3Tb/edit?usp=sharing&ouid=117130820869309836607&rtpof=true&sd=true)
@@ -59,7 +57,52 @@ Esta estructura aprovecha las ventajas de MongoDB al reducir la necesidad de rea
 *  RNF04 - El sistema debe mantener una disponibilidad mínima del 99% durante el horario de operación
 *  RNF05 - Un usuario nuevo debe poder realizar las operaciones básicas luego de una capacitación inicial de no más de 15 minutos
 *  RNF06 - El sistema debe responder a cualquier acción del usuario en menos de 3 segundos bajo condiciones normales de uso.
-* RMF07 - El sistema debe implementar control de acceso basado en roles y permisos.
+*  RMF07 - El sistema debe implementar control de acceso basado en roles y permisos.
+
+
+## 10- Informe de Avance - Sprint 4
+
+**Proyecto:** SGMB (Sistema de Gestión de Mesas para Bares)
+**Equipo: OpenCode
+**Project Manager (Sprint 4):
+**Periodo: Septiembre - Octubre 2026
+
+## 1. Resumen del Sprint
+El Sprint 4 se enfocó en la integración final, orquestación del entorno y aseguramiento de calidad (accesibilidad).
+
+## 2. Planificado vs. Logrado
+
+**Planificado:**
+- Despliegue orquestado con Docker Compose (Postgres, Mongo, Redis, Backend, Frontend).
+- Ejecución automática de migraciones y seeds al arrancar los contenedores.
+- Pruebas de accesibilidad y correcciones WCAG (Nivel A mínimo).
+- Preparación del Product Backlog final.
+
+**Logrado (100%):**
+- El archivo `docker-compose.yml` levanta toda la infraestructura correctamente.
+- Se alcanzaron métricas de 95/100 en Lighthouse (vistas de Login y Mesas).
+- Se solucionaron los errores de accesibilidad manual (BUG#10, BUG#11, BUG#12).
+
+**Pendiente:**
+- Ninguno (Sprint cerrado exitosamente).
+
+## 3. Problemas Enfrentados y Soluciones
+- **Variables de Entorno:** El compose fallaba inicialmente porque git ignora el `.env.desarrollo`. Se solucionó utilizando un archivo `.env.example` y documentando el paso en el README.
+- **Accesibilidad:** Se detectaron problemas de contraste y foco. Se corrigieron en los commits del 14-15/10.
+
+## 4. Estado de Riesgos
+
+| Riesgo | Impacto | Probabilidad | Estado / Mitigación |
+| :--- | :--- | :--- | :--- |
+| Incompatibilidad de puertos locales en Docker | Alto | Media | Mitigado. Se unificaron los mapeos en el compose. |
+| Retraso por baja participación de un integrante | Alto | Alta | Ocurrido. Se redistribuyó la carga de trabajo en la segunda semana. |
+
+## 5. Seguimiento del Gantt (Porcentaje de Avance)
+- Orquestación Docker Compose: 100%
+- Automatización de Migraciones/Seeds: 100%
+- Auditoría Lighthouse y WAVE: 100%
+- Corrección de Bugs (#10, #11, #12): 100%
+- Actualización de Documentación: 100%
 
 
 

@@ -64,7 +64,7 @@ Esta estructura aprovecha las ventajas de MongoDB al reducir la necesidad de rea
 
 **Proyecto:** SGMB (Sistema de Gestión de Mesas para Bares)
 **Equipo: OpenCode
-**Project Manager (Sprint 4):
+**Project Manager Aldo A Minoldo(Sprint 4):
 **Periodo: Septiembre - Octubre 2026
 
 ## 10.1. Resumen del Sprint

@@ -60,7 +60,7 @@ Esta estructura aprovecha las ventajas de MongoDB al reducir la necesidad de rea
 *  RMF07 - El sistema debe implementar control de acceso basado en roles y permisos.
 
 
-## 10- Informe de Avance - Sprint 4
+## 10- Informe de Avance-Sprint 4
 
 **Proyecto:** SGMB (Sistema de Gestión de Mesas para Bares)
 **Equipo: OpenCode

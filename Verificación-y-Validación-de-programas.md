@@ -74,6 +74,21 @@ ng test --watch=false
 ```
 
 3. ###  API (Postman / Newman)
+```bash
+# Opción A: Ejecución mediante Newman CLI (Global)
+
+# Instalar Newman y el generador de reportes HTML (opcional)
+npm install -g newman newman-reporter-htmlextra
+
+# Ejecutar la suite de pruebas de la API pasando la colección y el entorno
+newman run postman/sgmb_collection.json -e postman/sgmb_environment.json
+
+# Generar reporte HTML con el detalle de ejecución de la API (opcional)
+newman run postman/sgmb_collection.json -e postman/sgmb_environment.json -r htmlextra --reporter-htmlextra-export postman/reporte_api.html
+
+# Opción B: Ejecución directa sin instalación global (usando npx)
+npx newman run postman/sgmb_collection.json -e postman/sgmb_environment.json
+```
 
 4. ### E2E Frontend (Playwright)
 ```bash

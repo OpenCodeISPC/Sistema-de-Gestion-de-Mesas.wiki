@@ -373,6 +373,19 @@ Axe-Core
 <img width="734" height="387" alt="TestAxe-CoreDashboard" src="https://github.com/user-attachments/assets/a035ede7-d4da-4bb2-b2f8-4a707ea84976" />
 
 
+**Print de pantalla Comandas**
+
+Lighthouse
+
+<img width="716" height="788" alt="TestLighthouseComandas" src="https://github.com/user-attachments/assets/e48bd92b-6faf-4207-804d-471ff3be078d" />
+
+Axe-Core
+
+<img width="746" height="438" alt="TestAxe-CoreComandas" src="https://github.com/user-attachments/assets/9898b407-f87b-40e5-8f58-311708bde976" />
+
+
+
+
 
 </details>\
 

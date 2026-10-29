@@ -387,6 +387,6 @@ Axe-Core
 
 </details>\
 
-## Anexos:
+## Anexos de cierre:
 *   Plantilla de ABP: [ABP-VyV](https://docs.google.com/document/d/1Tjg6DVT9eIGeYgIkndgNBVVaYk49gAzo/edit)
 * Poster ABP: [Poster](https://drive.google.com/drive/folders/1KTxetVrFPLh607EOiTwhkjNegxrQVR0-?hl=es-419)

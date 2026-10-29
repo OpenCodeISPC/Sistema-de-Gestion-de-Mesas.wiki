@@ -154,6 +154,9 @@ Este documento detalla cómo la suite de pruebas implementada para el módulo Pr
 
 **Print de pantalla**
 <img width="1733" height="490" alt="reporte_coverage_backend" src="https://github.com/user-attachments/assets/dda546c9-f4d4-4893-9f0b-757fb4e37256" />
+<img width="1549" height="377" alt="reporte-coverage-error" src="https://github.com/user-attachments/assets/85555977-838b-4a6d-91f4-0f786bda5c87" />
+<img width="1168" height="515" alt="reporte-coverage-error2" src="https://github.com/user-attachments/assets/6b99c7f2-506f-4dae-8101-fd26b3c43998" />
+
 * 🔗 <b><a href="https://drive.google.com/file/d/1V7zc3LGhXTWxPUmUVcepxaTq-gW-Chu8/view?usp=sharing" target="_blank">Haz click aquí para ver/descargar el reporte HTML completo</a></b>
 </details>
 

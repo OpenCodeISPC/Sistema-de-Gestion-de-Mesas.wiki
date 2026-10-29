@@ -389,4 +389,4 @@ Axe-Core
 
 ## Anexos de cierre:
 *   Plantilla de ABP: [ABP-VyV](https://docs.google.com/document/d/1Tjg6DVT9eIGeYgIkndgNBVVaYk49gAzo/edit)
-* Poster ABP: [[Poster](https://drive.google.com/drive/folders/1KTxetVrFPLh607EOiTwhkjNegxrQVR0-?hl=es-419)](https://drive.google.com/file/d/1z8W3bCkfds4WQzxti5Yhwp1H3WMDY4N6/view?usp=sharing)
+* Poster ABP: [[Poster](https://drive.google.com/file/d/1z8W3bCkfds4WQzxti5Yhwp1H3WMDY4N6/view?usp=sharing)]

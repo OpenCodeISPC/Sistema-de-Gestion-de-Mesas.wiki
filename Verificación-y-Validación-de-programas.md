@@ -177,9 +177,14 @@ Este documento detalla la suite de pruebas automatizadas sobre la API REST expue
 
 - **Implementación:** Se organizó la colección por módulos (`/auth/`, `/mesas/`, `/pedidos/`, `/comandas/`, `/caja/` y `/auditoria/`). Se parametrizaron las variables de entorno (`baseUrl`, `accessToken`, `refreshToken`, `idMesa`, `idPedido`) para permitir ejecuciones limpias en cualquier entorno local o Docker.
 
+<img width="1672" height="941" alt="AUT-API-01" src="https://github.com/user-attachments/assets/09c9cce6-d37f-43a5-a47b-e3901eadc441" />
+
+
 **AUT-API-02: Automatización de Autenticación JWT y Captura de Tokens**
 
 - **Implementación:** Se implementaron scripts en la pestaña *Tests* del request `POST /api/auth/login/` para extraer automáticamente el token `access` y asignarlo dinámicamente a las cabeceras de autorización (`Authorization: Bearer {{accessToken}}`).
+
+<img width="1672" height="941" alt="AUT-API-02" src="https://github.com/user-attachments/assets/8208aee1-cd98-4c76-81da-2584e1ac2379" />
 
 </details>
 

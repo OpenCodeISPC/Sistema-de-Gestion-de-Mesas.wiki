@@ -343,9 +343,15 @@ Este documento detalla los resultados de la evaluación de accesibilidad (Nivel 
 <img width="728" height="733" alt="Captura de pantalla 2026-10-10 204750" src="https://github.com/user-attachments/assets/802a998c-abf4-49ff-befd-624ef8237618" />
 </br>
 
+<img width="742" height="439" alt="TestAxe-Core" src="https://github.com/user-attachments/assets/2dd10969-d084-4490-a7d0-c523933cb06f" />
+
+
 **Print de pantalla login**
 
 <img width="724" height="728" alt="Captura de pantalla 2026-10-10 204550" src="https://github.com/user-attachments/assets/d826d4be-c931-4bc7-8dfb-b80777841e1a" />
+
+
+<img width="733" height="384" alt="TestAxe-CoreLogin" src="https://github.com/user-attachments/assets/2ac019f9-753c-437b-9239-6dfb6cacdd83" />
 
 </details>\
 

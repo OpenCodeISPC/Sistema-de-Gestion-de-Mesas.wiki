@@ -340,18 +340,39 @@ Este documento detalla los resultados de la evaluación de accesibilidad (Nivel 
 
 **Print de pantalla mesas**
 
+lighthouse
+
 <img width="728" height="733" alt="Captura de pantalla 2026-10-10 204750" src="https://github.com/user-attachments/assets/802a998c-abf4-49ff-befd-624ef8237618" />
 </br>
+
+Axe-Core
 
 <img width="742" height="439" alt="TestAxe-Core" src="https://github.com/user-attachments/assets/2dd10969-d084-4490-a7d0-c523933cb06f" />
 
 
 **Print de pantalla login**
 
+Lighthouse
+
 <img width="724" height="728" alt="Captura de pantalla 2026-10-10 204550" src="https://github.com/user-attachments/assets/d826d4be-c931-4bc7-8dfb-b80777841e1a" />
 
+Axe-Core
 
 <img width="733" height="384" alt="TestAxe-CoreLogin" src="https://github.com/user-attachments/assets/2ac019f9-753c-437b-9239-6dfb6cacdd83" />
+
+
+
+**Print de pantalla Dashboard**
+
+Lighthouse
+
+<img width="721" height="653" alt="TestLigthoueDashboard" src="https://github.com/user-attachments/assets/d7687762-c650-47ec-b78a-5521365e32b0" />
+
+Axe-Core
+
+<img width="734" height="387" alt="TestAxe-CoreDashboard" src="https://github.com/user-attachments/assets/a035ede7-d4da-4bb2-b2f8-4a707ea84976" />
+
+
 
 </details>\
 

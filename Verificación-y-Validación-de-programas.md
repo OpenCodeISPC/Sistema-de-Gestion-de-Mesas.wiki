@@ -10,8 +10,6 @@
 
   *  Plantilla de Reportes de Bugs: [Reportes](https://docs.google.com/document/d/1cdZwnZwh8ZBCiY8yxbNXpQHoaRFHH9VI/edit)
 
-  *  Plantilla de ABP: [ABP-VyV](https://docs.google.com/document/d/1Tjg6DVT9eIGeYgIkndgNBVVaYk49gAzo/edit)
-
 
 ---
 ##  2. Estrategia de Automatización y Pirámide de Pruebas
@@ -389,3 +387,6 @@ Axe-Core
 
 </details>\
 
+## Anexos:
+*   Plantilla de ABP: [ABP-VyV](https://docs.google.com/document/d/1Tjg6DVT9eIGeYgIkndgNBVVaYk49gAzo/edit)
+* Poster ABP: [Poster](https://drive.google.com/drive/folders/1KTxetVrFPLh607EOiTwhkjNegxrQVR0-?hl=es-419)
